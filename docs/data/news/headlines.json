@@ -1,16 +1,10 @@
 {
-  "updated_at": "2026-11-28T16:16:57+08:00",
+  "updated_at": "2026-11-29T04:28:29+08:00",
   "sources": [
     {
       "name": "人民网·要闻播报",
       "url": "http://www.people.com.cn",
       "items": [
-        {
-          "title": "国务院任免国家工作人员",
-          "url": "http://politics.people.com.cn/n1/2026/1128/c1001-40841998.html",
-          "summary": "",
-          "time": ""
-        },
         {
           "title": "《党校公开课（中国故事）》上线播出",
           "url": "http://politics.people.com.cn/n1/2026/1128/c461001-40842005.html",
@@ -20,6 +14,12 @@
         {
           "title": "11个部门联合公布应用规定支持不同数字身份间互通互认",
           "url": "http://finance.people.com.cn/n1/2026/1128/c1004-40841996.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "巴基斯坦总理与巴航天员天地通话并问候中国航天员",
+          "url": "https://world.people.com.cn/n1/2026/1129/c1002-40842172.html",
           "summary": "",
           "time": ""
         },
@@ -36,18 +36,6 @@
           "time": ""
         },
         {
-          "title": "超强厄尔尼诺影响正加强 各地各部门部署应对",
-          "url": "http://society.people.com.cn/n1/2026/1128/c1008-40842140.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "巴基斯坦总理和国防军司令兼陆军参谋长同巴方航天员天地通话",
-          "url": "http://world.people.com.cn/n1/2026/1128/c1002-40842135.html",
-          "summary": "",
-          "time": ""
-        },
-        {
           "title": "1至10月我国物流运行分析",
           "url": "http://finance.people.com.cn/n1/2026/1128/c1004-40842126.html",
           "summary": "",
@@ -60,8 +48,20 @@
           "time": ""
         },
         {
-          "title": "全球交易规模最大的绿电大市场开市",
-          "url": "http://finance.people.com.cn/n1/2026/1128/c1004-40841995.html",
+          "title": "超强厄尔尼诺影响正加强 各地各部门部署应对",
+          "url": "http://society.people.com.cn/n1/2026/1128/c1008-40842140.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "“火力全开”保供应 “电”亮万家灯火",
+          "url": "http://finance.people.com.cn/n1/2026/1128/c1004-40842123.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "郑卢“空中丝路”：“双枢纽”串起全球产业链",
+          "url": "http://henan.people.com.cn/n2/2026/1128/c351638-41763671.html",
           "summary": "",
           "time": ""
         }
@@ -84,20 +84,32 @@
           "time": ""
         },
         {
-          "title": "最高法今日起发布第十一批新时代人民法庭建设案例",
-          "url": "https://www.news.cn/politics/20261128/52de79a93b224c7c995329a2a2fb577d/c.html",
-          "summary": "",
-          "time": ""
-        },
-        {
           "title": "广电总局公布网络视听节目不良传播行为治理案例",
           "url": "https://www.news.cn/politics/20261128/6ee78055fc694c6fa92cbb3bf9bd14ea/c.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "五部门部署家庭友好型工作场所建设",
-          "url": "https://www.news.cn/politics/20261128/8af01bbc1b194a6c8e9df831579c5da3/c.html",
+          "title": "中国文化产业发展大会聚焦提升文化产业竞争力",
+          "url": "https://www.news.cn/fortune/20261128/e3cf597a1ba54d68933c1d071d681446/c.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "1至10月物流运行分析：总额平稳增长 需求向新升级",
+          "url": "https://www.news.cn/fortune/20261128/4be56a0513c24ea099ceac5e492bbfd7/c.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "亚太数智赋能创新发展合作平台揭牌并启动建设",
+          "url": "https://www.news.cn/politics/20261128/5388d2f3ec1749359bf1b9c8fe0d99ff/c.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "第二十四届广州车展：新技术带来智能出行新体验",
+          "url": "https://www.news.cn/fortune/20261128/85fbd9e57cdb435e99daf9970d862248/c.html",
           "summary": "",
           "time": ""
         },
@@ -108,26 +120,14 @@
           "time": ""
         },
         {
-          "title": "浙川“牵手”三十年，东西部协作“山海情深”",
-          "url": "https://www.news.cn/politics/20261128/3aa5782203c74c188531495a00075adb/c.html",
+          "title": "社区医院开“健身房” 医生把运动和饮食都管起来了",
+          "url": "https://www.news.cn/politics/20261128/189836f27d8045fcada8ae4943334cae/c.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "人类基因组序列草图发表25年 这本“天书”有什么奥妙",
-          "url": "https://www.news.cn/politics/20261128/07dffbbf02f2493dbfcecf3d75de9372/c.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "山西启动“助农直销”为冬储菜找销路",
-          "url": "https://www.news.cn/local/20261128/c70027eeacc54729ae107fedd0358b99/c.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "甘浙特高压端对端联调 甘肃电能抵浙",
-          "url": "https://www.news.cn/local/20261128/b075253c3a384ea0b586783ed3e93e09/c.html",
+          "title": "“生态水”变“发展水”：北京河湖的幸福答卷",
+          "url": "https://www.news.cn/local/20261128/68398907843f4dcdb03868f86aeab826/c.html",
           "summary": "",
           "time": ""
         }
@@ -138,14 +138,14 @@
       "url": "https://www.ce.cn",
       "items": [
         {
-          "title": "总书记走进百姓家|让伊春老林区焕发青春活力",
-          "url": "http://www.ce.cn/xwzx/gnsz/szyw/202611/t20261128_3311194.shtml",
+          "title": "金观平：中国AI发展决不是\"少数人的盛宴\"",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261128_3310608.shtml",
           "summary": "",
           "time": ""
         },
         {
-          "title": "金观平：中国AI发展决不是“少数人的盛宴”",
-          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261128_3310608.shtml",
+          "title": "黄河流域9省区进出口总值连续20个月超5000亿元",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261128_3311421.shtml",
           "summary": "",
           "time": ""
         },
@@ -156,14 +156,14 @@
           "time": ""
         },
         {
-          "title": "广东经济生态观察之五：供需互促激活万千气象",
-          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261128_3310610.shtml",
+          "title": "我国探索全生命周期城市更新规划设计新路径",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261128_3311451.shtml",
           "summary": "",
           "time": ""
         },
         {
-          "title": "中国等共同参与 全球最大\"人造太阳\"建造有新进展",
-          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261128_3311382.shtml",
+          "title": "广东经济生态观察之五：供需互促激活万千气象",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261128_3310610.shtml",
           "summary": "",
           "time": ""
         },
@@ -174,8 +174,8 @@
           "time": ""
         },
         {
-          "title": "前10月规上工业企业利润增16% 新动能快速成长",
-          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261128_3310609.shtml",
+          "title": "深谈｜需求不足，谁的压力最大？（视频）",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261128_3311302.shtml",
           "summary": "",
           "time": ""
         },
@@ -192,8 +192,8 @@
           "time": ""
         },
         {
-          "title": "推动“兴奋剂入刑”落到实处 体育总局解读",
-          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261128_3310710.shtml",
+          "title": "财经聚焦丨\"南客北上\"，\"冰雪+\"释放消费热动能",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261128_3311442.shtml",
           "summary": "",
           "time": ""
         }
