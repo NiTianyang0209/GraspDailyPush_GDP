@@ -1,31 +1,13 @@
 {
-  "updated_at": "2026-11-29T15:50:36+08:00",
+  "updated_at": "2026-11-30T04:47:28+08:00",
   "sources": [
     {
       "name": "人民网·要闻播报",
       "url": "http://www.people.com.cn",
       "items": [
         {
-          "title": "乡村振兴“好样子”！石椅羌寨生活越过越红火",
-          "url": "http://politics.people.com.cn/n1/2026/1129/c461001-40842393.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "2026“看中国 听世界”论坛​：共绘发展合作新图景",
-          "url": "http://world.people.com.cn/n1/2026/1129/c1002-40842189.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "巴基斯坦总理与巴航天员天地通话并问候中国航天员",
-          "url": "http://world.people.com.cn/n1/2026/1129/c1002-40842172.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "休戚与共 血脉相连——西藏推进中华民族共同体建设综述",
-          "url": "http://politics.people.com.cn/n1/2026/1129/c461001-40842173.html",
+          "title": "刘国中在山东调研时强调 扎实做好冬季农业生产工作",
+          "url": "http://politics.people.com.cn/n1/2026/1129/c1001-40842441.html",
           "summary": "",
           "time": ""
         },
@@ -36,32 +18,50 @@
           "time": ""
         },
         {
+          "title": "赵龙当选中共福建省委书记",
+          "url": "http://politics.people.com.cn/n1/2026/1129/c461001-40842418.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "罗文当选中共河北省委书记",
+          "url": "http://politics.people.com.cn/n1/2026/1129/c461001-40842429.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "王志军当选中共湖南省委书记",
+          "url": "http://politics.people.com.cn/n1/2026/1129/c461001-40842412.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "莫高义当选中共云南省委书记",
+          "url": "http://politics.people.com.cn/n1/2026/1129/c461001-40842413.html",
+          "summary": "",
+          "time": ""
+        },
+        {
           "title": "国台办发言人就台湾地区“九合一”选举结果答记者问",
           "url": "http://tw.people.com.cn/n1/2026/1129/c14657-40842342.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
-          "url": "http://finance.people.com.cn/n1/2026/1129/c1004-40842198.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "前10月全国社会物流总额同比增长4.8%",
-          "url": "http://finance.people.com.cn/n1/2026/1129/c1004-40842184.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "国有可移动革命文物达151万余件/套",
-          "url": "http://ent.people.com.cn/n1/2026/1129/c1012-40842180.html",
-          "summary": "",
-          "time": ""
-        },
-        {
           "title": "第二十八届高交会意向成交金额突破1750亿元",
           "url": "http://finance.people.com.cn/n1/2026/1129/c1004-40842175.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "亚太数智赋能创新发展合作平台揭牌并启动建设",
+          "url": "http://finance.people.com.cn/n1/2026/1129/c1004-40842178.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "粤港澳大湾区服务贸易“串链成势”护航企业出海",
+          "url": "http://finance.people.com.cn/n1/2026/1129/c1004-40842176.html",
           "summary": "",
           "time": ""
         }
@@ -72,14 +72,44 @@
       "url": "https://www.xinhuanet.com",
       "items": [
         {
-          "title": "权威数读·观中国",
-          "url": "https://www.news.cn/fortune/20261129/bd747a0b93444429946ba9b109c2d62f/c.html",
+          "title": "刘国中在山东调研",
+          "url": "https://www.news.cn/politics/leaders/20261129/b42e7c778f5d45ff9cae4ed29ba530ba/c.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "观全球【11月22日-28日】",
-          "url": "https://www.news.cn/world/20261129/85b2b7a9323b45419b737d67626811bd/c.html",
+          "title": "香港举行2026年度勋衔颁授典礼",
+          "url": "https://www.news.cn/gangao/20261129/5ceea48782564ab5925316c2db7af601/c.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "王志军当选湖南省委书记",
+          "url": "https://www.news.cn/politics/20261129/4a66f17652eb4840b308e027b14860e9/c.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "莫高义当选云南省委书记",
+          "url": "https://www.news.cn/politics/20261129/78a4c3f38c0341909dfb872a446b4135/c.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "赵龙当选福建省委书记",
+          "url": "https://www.news.cn/politics/20261129/c601ba9094ea4385aed1f984b2431eef/c.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "罗文当选河北省委书记",
+          "url": "https://www.news.cn/politics/20261129/4461b4a549ef4ffc8229049f4a28cf25/c.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "吞吐量超亿吨 运河岸边崛起内陆港",
+          "url": "https://www.news.cn/fortune/20261129/1ba8dadc42f14bf8ae22c9d546c0f944/c.html",
           "summary": "",
           "time": ""
         },
@@ -90,44 +120,14 @@
           "time": ""
         },
         {
-          "title": "跳出淡旺季桎梏 周末游升温激活长沙消费新动能",
-          "url": "https://www.news.cn/local/20261129/7e05aa705a2248b28d437dc4e33303c8/c.html",
+          "title": "山西非常规天然气增储上产 迎峰度冬“底气”足",
+          "url": "https://www.news.cn/local/20261129/4e6492f570b14a02bb8692a939a90f15/c.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "雪落兴安 泉暖人心 内蒙古阿尔山借冰雪“起舞”",
-          "url": "https://www.news.cn/local/20261129/8c635a158712489aa5af9a86a0eb3fa3/c.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "大湾区枢纽建设提速 南沙站迎来关键施工节点",
-          "url": "https://www.news.cn/fortune/20261129/f59265d6a01d46f8b4f6ad3722f2832b/c.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "国台办发言人就台湾地区“九合一”选举结果答问",
-          "url": "https://www.news.cn/tw/20261129/10586527911f4572ae388f7339488cfd/c.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "告别“烟熏火燎” 清洁能源为群众送上“绿色”暖冬",
-          "url": "https://www.news.cn/local/20261129/3f03733d92aa435c832b5986ba5ad490/c.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "在海南热带雨林里，有一种叫“雪花”的花被发现",
-          "url": "https://www.news.cn/local/20261129/594228e21aeb4bedbf32dc5213be9f28/c.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "赵松源入选U17男足世界杯小组赛十佳球员",
-          "url": "https://www.news.cn/sports/20261129/3c0350ff36284907aec06d8be89d5969/c.html",
+          "title": "南京举行大屠杀死难者家庭祭告活动",
+          "url": "https://www.news.cn/local/20261129/a2aa20f6ee044544ac0dc2e813345000/c.html",
           "summary": "",
           "time": ""
         }
@@ -138,14 +138,8 @@
       "url": "https://www.ce.cn",
       "items": [
         {
-          "title": "透过“太空握手”，读懂大国胸怀与担当",
-          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261129_3312057.shtml",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "黄河流域9省区进出口总值连续20个月超5000亿元",
-          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261128_3311421.shtml",
+          "title": "建设老年友好社会，关乎这一国家战略",
+          "url": "http://www.ce.cn/xwzx/gnsz/szyw/202611/t20261129_3312239.shtml",
           "summary": "",
           "time": ""
         },
@@ -168,8 +162,14 @@
           "time": ""
         },
         {
-          "title": "经济日报:\"399元羽绒服卖断货\"是消费降级吗",
-          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261128_3310621.shtml",
+          "title": "新一届湖南省委常委选举产生 王志军为省委书记",
+          "url": "http://district.ce.cn/newarea/sddy/202611/t20261129_3312210.shtml",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "外媒关注中国经济持续向好多个积极信号",
+          "url": "http://intl.ce.cn/sjjj/qy/202611/t20261129_3312183.shtml",
           "summary": "",
           "time": ""
         },
