@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T11:20:07+08:00",
+  "updated_at": "2026-12-03T16:01:42+08:00",
   "platforms": [
     {
       "name": "百度热搜",
@@ -7,93 +7,93 @@
       "items": [
         {
           "rank": 1,
-          "title": "习近平同金正恩会谈",
-          "heat": "7903965",
-          "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E9%87%91%E6%AD%A3%E6%81%A9%E4%BC%9A%E8%B0%88"
+          "title": "总书记关心非遗保护传承的故事",
+          "heat": "7903929",
+          "url": "https://www.baidu.com/s?wd=%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%85%B3%E5%BF%83%E9%9D%9E%E9%81%97%E4%BF%9D%E6%8A%A4%E4%BC%A0%E6%89%BF%E7%9A%84%E6%95%85%E4%BA%8B"
         },
         {
           "rank": 2,
-          "title": "国台办：沈伯洋是外部势力安插的棋子",
-          "heat": "7809663",
-          "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8F%B0%E5%8A%9E%EF%BC%9A%E6%B2%88%E4%BC%AF%E6%B4%8B%E6%98%AF%E5%A4%96%E9%83%A8%E5%8A%BF%E5%8A%9B%E5%AE%89%E6%8F%92%E7%9A%84%E6%A3%8B%E5%AD%90"
+          "title": "全面推行中小学教师交流轮岗",
+          "heat": "7808988",
+          "url": "https://www.baidu.com/s?wd=%E5%85%A8%E9%9D%A2%E6%8E%A8%E8%A1%8C%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%95%99%E5%B8%88%E4%BA%A4%E6%B5%81%E8%BD%AE%E5%B2%97"
         },
         {
           "rank": 3,
-          "title": "巴菲特去世：只把0.5%遗产留给孩子",
-          "heat": "7713599",
-          "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96%EF%BC%9A%E5%8F%AA%E6%8A%8A0.5%25%E9%81%97%E4%BA%A7%E7%95%99%E7%BB%99%E5%AD%A9%E5%AD%90"
+          "title": "疑似中国被盗青铜器现身巴黎拍卖",
+          "heat": "7713473",
+          "url": "https://www.baidu.com/s?wd=%E7%96%91%E4%BC%BC%E4%B8%AD%E5%9B%BD%E8%A2%AB%E7%9B%97%E9%9D%92%E9%93%9C%E5%99%A8%E7%8E%B0%E8%BA%AB%E5%B7%B4%E9%BB%8E%E6%8B%8D%E5%8D%96"
         },
         {
           "rank": 4,
-          "title": "中国人的三餐四季 正被世界看见",
-          "heat": "7618538",
-          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E4%B8%89%E9%A4%90%E5%9B%9B%E5%AD%A3%20%E6%AD%A3%E8%A2%AB%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A7%81"
+          "title": "我国残疾人文化体育生活日益丰富",
+          "heat": "7618345",
+          "url": "https://www.baidu.com/s?wd=%E6%88%91%E5%9B%BD%E6%AE%8B%E7%96%BE%E4%BA%BA%E6%96%87%E5%8C%96%E4%BD%93%E8%82%B2%E7%94%9F%E6%B4%BB%E6%97%A5%E7%9B%8A%E4%B8%B0%E5%AF%8C"
         },
         {
           "rank": 5,
-          "title": "董明珠痛骂的“造车害虫”到底是谁",
-          "heat": "7522390",
-          "url": "https://www.baidu.com/s?wd=%E8%91%A3%E6%98%8E%E7%8F%A0%E7%97%9B%E9%AA%82%E7%9A%84%E2%80%9C%E9%80%A0%E8%BD%A6%E5%AE%B3%E8%99%AB%E2%80%9D%E5%88%B0%E5%BA%95%E6%98%AF%E8%B0%81"
+          "title": "深圳卫健委提醒减少接触购物小票",
+          "heat": "7522183",
+          "url": "https://www.baidu.com/s?wd=%E6%B7%B1%E5%9C%B3%E5%8D%AB%E5%81%A5%E5%A7%94%E6%8F%90%E9%86%92%E5%87%8F%E5%B0%91%E6%8E%A5%E8%A7%A6%E8%B4%AD%E7%89%A9%E5%B0%8F%E7%A5%A8"
         },
         {
           "rank": 6,
-          "title": "不要总等曝光了才“连夜调查”",
-          "heat": "7423566",
-          "url": "https://www.baidu.com/s?wd=%E4%B8%8D%E8%A6%81%E6%80%BB%E7%AD%89%E6%9B%9D%E5%85%89%E4%BA%86%E6%89%8D%E2%80%9C%E8%BF%9E%E5%A4%9C%E8%B0%83%E6%9F%A5%E2%80%9D"
+          "title": "自杀式无人机蜂巢亮相航展",
+          "heat": "7427538",
+          "url": "https://www.baidu.com/s?wd=%E8%87%AA%E6%9D%80%E5%BC%8F%E6%97%A0%E4%BA%BA%E6%9C%BA%E8%9C%82%E5%B7%A2%E4%BA%AE%E7%9B%B8%E8%88%AA%E5%B1%95"
         },
         {
           "rank": 7,
-          "title": "“股神”巴菲特去世",
-          "heat": "7332188",
-          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%82%A1%E7%A5%9E%E2%80%9D%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96"
+          "title": "金正恩访华 外交部：取得圆满成功",
+          "heat": "7328937",
+          "url": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E5%8D%8E%20%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E5%8F%96%E5%BE%97%E5%9C%86%E6%BB%A1%E6%88%90%E5%8A%9F"
         },
         {
           "rank": 8,
-          "title": "72岁长子回应巴菲特去世",
-          "heat": "7232717",
-          "url": "https://www.baidu.com/s?wd=72%E5%B2%81%E9%95%BF%E5%AD%90%E5%9B%9E%E5%BA%94%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96"
+          "title": "金正恩参观天津港",
+          "heat": "7232374",
+          "url": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E5%A4%A9%E6%B4%A5%E6%B8%AF"
         },
         {
           "rank": 9,
-          "title": "巩俐首部电视剧官宣",
-          "heat": "7137014",
-          "url": "https://www.baidu.com/s?wd=%E5%B7%A9%E4%BF%90%E9%A6%96%E9%83%A8%E7%94%B5%E8%A7%86%E5%89%A7%E5%AE%98%E5%AE%A3"
+          "title": "再也不相信芒果剪辑了",
+          "heat": "7143228",
+          "url": "https://www.baidu.com/s?wd=%E5%86%8D%E4%B9%9F%E4%B8%8D%E7%9B%B8%E4%BF%A1%E8%8A%92%E6%9E%9C%E5%89%AA%E8%BE%91%E4%BA%86"
         },
         {
           "rank": 10,
-          "title": "“蝙蝠侠再也没有管家了”",
-          "heat": "7047338",
-          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%9D%99%E8%9D%A0%E4%BE%A0%E5%86%8D%E4%B9%9F%E6%B2%A1%E6%9C%89%E7%AE%A1%E5%AE%B6%E4%BA%86%E2%80%9D"
+          "title": "巩俐张艺谋被指忘了初心",
+          "heat": "7040843",
+          "url": "https://www.baidu.com/s?wd=%E5%B7%A9%E4%BF%90%E5%BC%A0%E8%89%BA%E8%B0%8B%E8%A2%AB%E6%8C%87%E5%BF%98%E4%BA%86%E5%88%9D%E5%BF%83"
         },
         {
           "rank": 11,
-          "title": "曾亮相九三阅兵的无人机来中国航展了",
-          "heat": "6950252",
-          "url": "https://www.baidu.com/s?wd=%E6%9B%BE%E4%BA%AE%E7%9B%B8%E4%B9%9D%E4%B8%89%E9%98%85%E5%85%B5%E7%9A%84%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%9D%A5%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E4%BA%86"
+          "title": "一代神车雷克萨斯都要落幕了吗",
+          "heat": "6951689",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%80%E4%BB%A3%E7%A5%9E%E8%BD%A6%E9%9B%B7%E5%85%8B%E8%90%A8%E6%96%AF%E9%83%BD%E8%A6%81%E8%90%BD%E5%B9%95%E4%BA%86%E5%90%97"
         },
         {
           "rank": 12,
-          "title": "北京网络辟谣优秀作品：第二次人生",
-          "heat": "6856203",
-          "url": "https://www.baidu.com/s?wd=%E5%8C%97%E4%BA%AC%E7%BD%91%E7%BB%9C%E8%BE%9F%E8%B0%A3%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%EF%BC%9A%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BA%BA%E7%94%9F"
+          "title": "金融监管部门要求提前退保？假",
+          "heat": "6852271",
+          "url": "https://www.baidu.com/s?wd=%E9%87%91%E8%9E%8D%E7%9B%91%E7%AE%A1%E9%83%A8%E9%97%A8%E8%A6%81%E6%B1%82%E6%8F%90%E5%89%8D%E9%80%80%E4%BF%9D%EF%BC%9F%E5%81%87"
         },
         {
           "rank": 13,
-          "title": "中国航展主题曲《长空王者》发布",
-          "heat": "6755216",
-          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E4%B8%BB%E9%A2%98%E6%9B%B2%E3%80%8A%E9%95%BF%E7%A9%BA%E7%8E%8B%E8%80%85%E3%80%8B%E5%8F%91%E5%B8%83"
+          "title": "1米9艺考生考完24小时吃了6顿",
+          "heat": "6752423",
+          "url": "https://www.baidu.com/s?wd=1%E7%B1%B39%E8%89%BA%E8%80%83%E7%94%9F%E8%80%83%E5%AE%8C24%E5%B0%8F%E6%97%B6%E5%90%83%E4%BA%866%E9%A1%BF"
         },
         {
           "rank": 14,
-          "title": "王力宏子女近况惹人担忧",
-          "heat": "6662387",
-          "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%8A%9B%E5%AE%8F%E5%AD%90%E5%A5%B3%E8%BF%91%E5%86%B5%E6%83%B9%E4%BA%BA%E6%8B%85%E5%BF%A7"
+          "title": "中方回应“黄仁勋承认运芯片到中国”",
+          "heat": "6665250",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E2%80%9C%E9%BB%84%E4%BB%81%E5%8B%8B%E6%89%BF%E8%AE%A4%E8%BF%90%E8%8A%AF%E7%89%87%E5%88%B0%E4%B8%AD%E5%9B%BD%E2%80%9D"
         },
         {
           "rank": 15,
-          "title": "巴菲特离世留下的“天问”",
-          "heat": "6568298",
-          "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E7%A6%BB%E4%B8%96%E7%95%99%E4%B8%8B%E7%9A%84%E2%80%9C%E5%A4%A9%E9%97%AE%E2%80%9D"
+          "title": "杭州锦江集团被立案调查",
+          "heat": "6561830",
+          "url": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E9%94%A6%E6%B1%9F%E9%9B%86%E5%9B%A2%E8%A2%AB%E7%AB%8B%E6%A1%88%E8%B0%83%E6%9F%A5"
         }
       ]
     },
@@ -103,93 +103,93 @@
       "items": [
         {
           "rank": 1,
-          "title": "女性心梗的典型症状不是胸痛",
-          "heat": "1086138",
-          "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E6%80%A7%E5%BF%83%E6%A2%97%E7%9A%84%E5%85%B8%E5%9E%8B%E7%97%87%E7%8A%B6%E4%B8%8D%E6%98%AF%E8%83%B8%E7%97%9B&type=hot"
+          "title": "多发一个月工资不敢贪",
+          "heat": "1567890",
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%9A%E5%8F%91%E4%B8%80%E4%B8%AA%E6%9C%88%E5%B7%A5%E8%B5%84%E4%B8%8D%E6%95%A2%E8%B4%AA&type=hot"
         },
         {
           "rank": 2,
-          "title": "詹姆斯快42了还隔扣",
-          "heat": "782819",
-          "url": "https://s.weibo.com/weibo?q=%E8%A9%B9%E5%A7%86%E6%96%AF%E5%BF%AB42%E4%BA%86%E8%BF%98%E9%9A%94%E6%89%A3&type=hot"
+          "title": "吒宝 法令纹",
+          "heat": "903470",
+          "url": "https://s.weibo.com/weibo?q=%E5%90%92%E5%AE%9D%20%E6%B3%95%E4%BB%A4%E7%BA%B9&type=hot"
         },
         {
           "rank": 3,
-          "title": "中国46项非遗位居世界第一",
-          "heat": "619454",
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD46%E9%A1%B9%E9%9D%9E%E9%81%97%E4%BD%8D%E5%B1%85%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80&type=hot"
+          "title": "中国人的故事从一顿饭开始",
+          "heat": "703842",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E6%95%85%E4%BA%8B%E4%BB%8E%E4%B8%80%E9%A1%BF%E9%A5%AD%E5%BC%80%E5%A7%8B&type=hot"
         },
         {
           "rank": 4,
-          "title": "巩俐首部剧集",
-          "heat": "613080",
-          "url": "https://s.weibo.com/weibo?q=%E5%B7%A9%E4%BF%90%E9%A6%96%E9%83%A8%E5%89%A7%E9%9B%86&type=hot"
+          "title": "嘉宾对白小纯态度温差",
+          "heat": "678600",
+          "url": "https://s.weibo.com/weibo?q=%E5%98%89%E5%AE%BE%E5%AF%B9%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%80%81%E5%BA%A6%E6%B8%A9%E5%B7%AE&type=hot"
         },
         {
           "rank": 5,
-          "title": "结婚31年才懂别想改变对方",
-          "heat": "400600",
-          "url": "https://s.weibo.com/weibo?q=%E7%BB%93%E5%A9%9A31%E5%B9%B4%E6%89%8D%E6%87%82%E5%88%AB%E6%83%B3%E6%94%B9%E5%8F%98%E5%AF%B9%E6%96%B9&type=hot"
+          "title": "妈说错了撤回一下",
+          "heat": "656732",
+          "url": "https://s.weibo.com/weibo?q=%E5%A6%88%E8%AF%B4%E9%94%99%E4%BA%86%E6%92%A4%E5%9B%9E%E4%B8%80%E4%B8%8B&type=hot"
         },
         {
           "rank": 6,
-          "title": "巴菲特去世",
-          "heat": "384194",
-          "url": "https://s.weibo.com/weibo?q=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96&type=hot"
+          "title": "许飞爆哭是因为心疼厉娜",
+          "heat": "645843",
+          "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E7%88%86%E5%93%AD%E6%98%AF%E5%9B%A0%E4%B8%BA%E5%BF%83%E7%96%BC%E5%8E%89%E5%A8%9C&type=hot"
         },
         {
           "rank": 7,
-          "title": "2027年度代表色水漾蓝",
-          "heat": "379345",
-          "url": "https://s.weibo.com/weibo?q=2027%E5%B9%B4%E5%BA%A6%E4%BB%A3%E8%A1%A8%E8%89%B2%E6%B0%B4%E6%BC%BE%E8%93%9D&type=hot"
+          "title": "杨超越和斯凯奇的羊年奇遇",
+          "heat": "510801",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E8%B6%85%E8%B6%8A%E5%92%8C%E6%96%AF%E5%87%AF%E5%A5%87%E7%9A%84%E7%BE%8A%E5%B9%B4%E5%A5%87%E9%81%87&type=hot"
         },
         {
           "rank": 8,
-          "title": "巴菲特三个孩子都没走父亲的路",
-          "heat": "377459",
-          "url": "https://s.weibo.com/weibo?q=%E5%B7%B4%E8%8F%B2%E7%89%B9%E4%B8%89%E4%B8%AA%E5%AD%A9%E5%AD%90%E9%83%BD%E6%B2%A1%E8%B5%B0%E7%88%B6%E4%BA%B2%E7%9A%84%E8%B7%AF&type=hot"
+          "title": "全面推行中小学教师交流轮岗",
+          "heat": "465786",
+          "url": "https://s.weibo.com/weibo?q=%E5%85%A8%E9%9D%A2%E6%8E%A8%E8%A1%8C%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%95%99%E5%B8%88%E4%BA%A4%E6%B5%81%E8%BD%AE%E5%B2%97&type=hot"
         },
         {
           "rank": 9,
-          "title": "孙坚发长文夸唐嫣值得被爱",
-          "heat": "360624",
-          "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E5%9D%9A%E5%8F%91%E9%95%BF%E6%96%87%E5%A4%B8%E5%94%90%E5%AB%A3%E5%80%BC%E5%BE%97%E8%A2%AB%E7%88%B1&type=hot"
+          "title": "再也不相信芒果剪辑了",
+          "heat": "400110",
+          "url": "https://s.weibo.com/weibo?q=%E5%86%8D%E4%B9%9F%E4%B8%8D%E7%9B%B8%E4%BF%A1%E8%8A%92%E6%9E%9C%E5%89%AA%E8%BE%91%E4%BA%86&type=hot"
         },
         {
           "rank": 10,
-          "title": "后会友期也到了影视寒冬",
-          "heat": "355904",
-          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E4%B9%9F%E5%88%B0%E4%BA%86%E5%BD%B1%E8%A7%86%E5%AF%92%E5%86%AC&type=hot"
+          "title": "陈梦澄清退役传闻",
+          "heat": "399788",
+          "url": "https://s.weibo.com/weibo?q=%E9%99%88%E6%A2%A6%E6%BE%84%E6%B8%85%E9%80%80%E5%BD%B9%E4%BC%A0%E9%97%BB&type=hot"
         },
         {
           "rank": 11,
-          "title": "多方谈Elk未回归BLG",
-          "heat": "351199",
-          "url": "https://s.weibo.com/weibo?q=%E5%A4%9A%E6%96%B9%E8%B0%88Elk%E6%9C%AA%E5%9B%9E%E5%BD%92BLG&type=hot"
+          "title": "万项 董路",
+          "heat": "399343",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%87%E9%A1%B9%20%E8%91%A3%E8%B7%AF&type=hot"
         },
         {
           "rank": 12,
-          "title": "冯小刚女儿回应长相",
-          "heat": "344072",
-          "url": "https://s.weibo.com/weibo?q=%E5%86%AF%E5%B0%8F%E5%88%9A%E5%A5%B3%E5%84%BF%E5%9B%9E%E5%BA%94%E9%95%BF%E7%9B%B8&type=hot"
+          "title": "谢娜到底去没去实拍",
+          "heat": "398804",
+          "url": "https://s.weibo.com/weibo?q=%E8%B0%A2%E5%A8%9C%E5%88%B0%E5%BA%95%E5%8E%BB%E6%B2%A1%E5%8E%BB%E5%AE%9E%E6%8B%8D&type=hot"
         },
         {
           "rank": 13,
-          "title": "巴菲特1600亿美元遗产分配",
-          "heat": "332644",
-          "url": "https://s.weibo.com/weibo?q=%E5%B7%B4%E8%8F%B2%E7%89%B91600%E4%BA%BF%E7%BE%8E%E5%85%83%E9%81%97%E4%BA%A7%E5%88%86%E9%85%8D&type=hot"
+          "title": "白小纯 为啥要和好",
+          "heat": "398119",
+          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%20%E4%B8%BA%E5%95%A5%E8%A6%81%E5%92%8C%E5%A5%BD&type=hot"
         },
         {
           "rank": 14,
-          "title": "王力宏说婚前遭李靓蕾拳打脚踢",
-          "heat": "323606",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%8A%9B%E5%AE%8F%E8%AF%B4%E5%A9%9A%E5%89%8D%E9%81%AD%E6%9D%8E%E9%9D%93%E8%95%BE%E6%8B%B3%E6%89%93%E8%84%9A%E8%B8%A2&type=hot"
+          "title": "范丞丞 藏锋",
+          "heat": "397830",
+          "url": "https://s.weibo.com/weibo?q=%E8%8C%83%E4%B8%9E%E4%B8%9E%20%E8%97%8F%E9%94%8B&type=hot"
         },
         {
           "rank": 15,
-          "title": "厉娜联系四人未提许飞",
-          "heat": "313592",
-          "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E8%81%94%E7%B3%BB%E5%9B%9B%E4%BA%BA%E6%9C%AA%E6%8F%90%E8%AE%B8%E9%A3%9E&type=hot"
+          "title": "尖叫之夜阵容",
+          "heat": "397478",
+          "url": "https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E9%98%B5%E5%AE%B9&type=hot"
         }
       ]
     }
