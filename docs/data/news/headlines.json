@@ -1,49 +1,25 @@
 {
-  "updated_at": "2026-12-05T16:14:42+08:00",
+  "updated_at": "2026-12-06T04:47:52+08:00",
   "sources": [
     {
       "name": "人民网·要闻播报",
       "url": "http://www.people.com.cn",
       "items": [
         {
-          "title": "中央纪委国家监委召开河北暗访调研情况反馈会",
-          "url": "http://politics.people.com.cn/n1/2026/1205/c1001-40846077.html",
+          "title": "何立峰同法国经济、财政和工业、能源与数字主权部部长视频通话",
+          "url": "http://politics.people.com.cn/n1/2026/1205/c1001-40846274.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "2026中国正能量网络精品征集展播活动启动",
-          "url": "http://politics.people.com.cn/n1/2026/1205/c461001-40846084.html",
+          "title": "7部门联合印发新修订的《专职人民武装干部工作规定》",
+          "url": "http://politics.people.com.cn/n1/2026/1205/c461001-40846270.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "推进基础教育高质量发展有新部署",
-          "url": "http://edu.people.com.cn/n1/2026/1205/c1006-40846085.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "中方敦促少数西方国家彻底取消单边强制措施",
-          "url": "http://world.people.com.cn/n1/2026/1205/c1002-40846155.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "牙膏有了强制性国家标准",
-          "url": "http://finance.people.com.cn/n1/2026/1205/c1004-40846064.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "使命在肩  法治在心——“2026年度法治人物”群像扫描",
-          "url": "http://society.people.com.cn/n1/2026/1205/c1008-40846078.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "高端访谈｜“读懂中国对世界各国具有重要意义”",
-          "url": "http://world.people.com.cn/n1/2026/1205/c1002-40846067.html",
+          "title": "沈海高速隧道着火事故客车及货车驾驶员等5人被控制",
+          "url": "http://society.people.com.cn/n1/2026/1205/c1008-40846296.html",
           "summary": "",
           "time": ""
         },
@@ -60,8 +36,32 @@
           "time": ""
         },
         {
+          "title": "法治的力量，这样被看见",
+          "url": "http://society.people.com.cn/n1/2026/1205/c1008-40846251.html",
+          "summary": "",
+          "time": ""
+        },
+        {
           "title": "广东江门：社区有事，找“婆婆妈妈公司”",
           "url": "http://society.people.com.cn/n1/2026/1205/c1008-40846079.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "从难题中看到良机",
+          "url": "http://society.people.com.cn/n1/2026/1205/c1008-40846080.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "西藏自治区级文物保护单位增至783处",
+          "url": "http://ent.people.com.cn/n1/2026/1205/c1012-40846254.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "毛纳村，与雨林共生",
+          "url": "http://env.people.com.cn/n1/2026/1205/c1010-40846081.html",
           "summary": "",
           "time": ""
         }
@@ -72,38 +72,20 @@
       "url": "https://www.xinhuanet.com",
       "items": [
         {
-          "title": "法治润民心：多地开展宪法宣传活动",
-          "url": "https://www.news.cn/legal/20261205/7075fcfe4ea54b6693d5e8013e74bd6a/c.html",
+          "title": "何立峰同法国经济、财政和工业、能源与数字主权部部长莱斯屈尔举行视频通话",
+          "url": "https://www.news.cn/politics/leaders/20261205/bb4cc030b2f84bcbbaa2b04a5ba0072a/c.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "西藏自治区级文物保护单位增至783处",
-          "url": "https://www.news.cn/politics/20261205/77dde73464024299886ad040125386b0/c.html",
+          "title": "7部门印发新修订的《专职人民武装干部工作规定》",
+          "url": "https://www.news.cn/politics/20261205/57474f18d6d742029eca2183d168541e/c.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "雄安新区人才需求持续增长",
-          "url": "https://www.news.cn/local/20261205/193eff1981124ebd9b436ed46e90e5a6/c.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "“AI老师”走进操场，如何让孩子安全“动到位”？",
-          "url": "https://www.news.cn/sports/20261205/353d6a3df5284f2ca2e2ca87587fd6f9/c.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "珠江流域2026至2027年度首次压咸补淡启动",
-          "url": "https://www.news.cn/politics/20261205/9c79f62c78914044a7c01a37f0f39124/c.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "71家棉花企业在郑商所“绿色助企”专项试点工作备案",
-          "url": "https://www.news.cn/fortune/20261205/ea116898672a4cd99c3ca3079177455a/c.html",
+          "title": "联合国教科文组织第21届非遗大会在福建厦门闭幕",
+          "url": "https://www.news.cn/world/20261205/44800d4de4264fe7944e05cf794dbb50/c.html",
           "summary": "",
           "time": ""
         },
@@ -114,8 +96,14 @@
           "time": ""
         },
         {
-          "title": "全球首座半潜式海上风电制氢平台在琼开启部署试验",
-          "url": "https://www.news.cn/politics/20261205/94d828a45b03421fb4773ec429973246/c.html",
+          "title": "我国首次完成海拔3000米以上交流特高压带电作业",
+          "url": "https://www.news.cn/local/20261205/689ebf86b09740fba671f171bd1d8490/c.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "从国际赛场到世界市场：中国摩企高质量出海",
+          "url": "https://www.news.cn/world/20261205/e7695e593ac547e7b1426e221b145d4c/c.html",
           "summary": "",
           "time": ""
         },
@@ -126,8 +114,20 @@
           "time": ""
         },
         {
-          "title": "周末南方气温将大面积创新高",
-          "url": "https://www.news.cn/politics/20261205/11d99190036441e7aa62a094967360b9/c.html",
+          "title": "香港六号干线6日开通 贯通九龙东西和将军澳",
+          "url": "https://www.news.cn/gangao/20261205/b8bda9caa5744a16ab1629a600c4a952/c.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "厦金“小三通”航线年度出入境旅客突破200万人次",
+          "url": "https://www.news.cn/tw/20261205/51b0d23d1fa44c2b9a927e9961f663e0/c.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "海峡两岸和澳门教育界深入探讨基础教育发展",
+          "url": "https://education.news.cn/20261205/f1cd56ee70f2428386eb7ef376946af7/c.html",
           "summary": "",
           "time": ""
         }
@@ -162,20 +162,14 @@
           "time": ""
         },
         {
-          "title": "事关“老鼠仓”、",
-          "url": "http://finance.ce.cn/stock/gsgdbd/202612/t20261204_3320560.shtml",
+          "title": "天问二号探测器首次成功开展小行星采样",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261205_3321029.shtml",
           "summary": "",
           "time": ""
         },
         {
-          "title": "内幕交易，证监会分别征求意见",
-          "url": "http://finance.ce.cn/stock/gsgdbd/202612/t20261204_3320562.shtml",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "世界最快高铁列车完成设计定型",
-          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261205_3320934.shtml",
+          "title": "时速400公里 世界最快高铁列车完成设计定型",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261205_3321014.shtml",
           "summary": "",
           "time": ""
         },
@@ -194,6 +188,12 @@
         {
           "title": "消费选择更多元！“平替”走红不意味着市场衰退",
           "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261205_3320654.shtml",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "税务部门：个人折价出售闲置物品无需缴纳个税",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261205_3320730.shtml",
           "summary": "",
           "time": ""
         }
