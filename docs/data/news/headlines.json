@@ -1,16 +1,10 @@
 {
-  "updated_at": "2026-12-06T15:59:17+08:00",
+  "updated_at": "2026-12-07T04:49:22+08:00",
   "sources": [
     {
       "name": "人民网·要闻播报",
       "url": "http://www.people.com.cn",
       "items": [
-        {
-          "title": "共同营造清朗涉军网络生态",
-          "url": "http://military.people.com.cn/n1/2026/1206/c1011-40846348.html",
-          "summary": "",
-          "time": ""
-        },
         {
           "title": "国务院安委办对福建泉州、山西太原开展安全生产约谈",
           "url": "http://society.people.com.cn/n1/2026/1206/c1008-40846541.html",
@@ -18,14 +12,14 @@
           "time": ""
         },
         {
-          "title": "我国专精特新“小巨人”企业超1.9万家",
-          "url": "http://finance.people.com.cn/n1/2026/1206/c1004-40846331.html",
+          "title": "183舰舰名为珠海舰 四川舰即将加入人民海军战斗序列",
+          "url": "http://military.people.com.cn/n1/2026/1206/c1011-40846561.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "我国海上风电装机容量突破5000万千瓦",
-          "url": "https://finance.people.com.cn/n1/2026/1206/c1004-40846504.html",
+          "title": "我国为重复使用火箭设立标准体系",
+          "url": "https://finance.people.com.cn/n1/2026/1206/c1004-40846557.html",
           "summary": "",
           "time": ""
         },
@@ -36,32 +30,38 @@
           "time": ""
         },
         {
-          "title": "四川舰即将加入人民海军战斗序列",
-          "url": "http://military.people.com.cn/n1/2026/1206/c1011-40846537.html",
+          "title": "我国海上风电装机容量突破5000万千瓦",
+          "url": "https://finance.people.com.cn/n1/2026/1206/c1004-40846504.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "天问二号探测器首次成功开展小行星采样",
-          "url": "http://finance.people.com.cn/n1/2026/1206/c1004-40846315.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "我国首次完成海拔3000米以上交流特高压带电作业",
-          "url": "http://finance.people.com.cn/n1/2026/1206/c1004-40846318.html",
-          "summary": "",
-          "time": ""
-        },
-        {
-          "title": "全球最快高铁列车迈向量产",
-          "url": "http://finance.people.com.cn/n1/2026/1206/c1004-40846329.html",
+          "title": "我国自研500兆瓦冲击式水轮机转轮安装就位",
+          "url": "https://finance.people.com.cn/n1/2026/1206/c1004-40846554.html",
           "summary": "",
           "time": ""
         },
         {
           "title": "西渝高铁华蓥山隧道贯通",
           "url": "http://society.people.com.cn/n1/2026/1206/c1008-40846535.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "沈海高速福鼎段隧道事故伤者病情趋稳",
+          "url": "http://society.people.com.cn/n1/2026/1206/c1008-40846547.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "直击丨现场作业有序推进",
+          "url": "http://fj.people.com.cn/n2/2026/1206/c181466-41771316.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "探馆2026数智科技生态大会 感受“人工智能+”活力",
+          "url": "http://gd.people.com.cn/n2/2026/1206/c123932-41771173.html",
           "summary": "",
           "time": ""
         }
@@ -72,38 +72,38 @@
       "url": "https://www.xinhuanet.com",
       "items": [
         {
-          "title": "7部门印发新修订的《专职人民武装干部工作规定》",
-          "url": "https://www.news.cn/politics/20261205/57474f18d6d742029eca2183d168541e/c.html",
+          "title": "中国空军致力于推动无人智能领域持续健康和平发展",
+          "url": "https://www.news.cn/politics/20261206/abb17cae5bad43e39463e8d1b02caf13/c.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "联合国教科文组织第21届非遗大会在福建厦门闭幕",
-          "url": "https://www.news.cn/world/20261205/44800d4de4264fe7944e05cf794dbb50/c.html",
+          "title": "证监会今年督促37家公司大股东归还占用资金超196亿元",
+          "url": "https://www.news.cn/fortune/20261206/1d555135e5094e4f80e953892e4d62bd/c.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "黑龙江因地制宜发展新质生产力三年观察",
-          "url": "https://www.news.cn/local/20261206/b4cad7bd431d4655853706180bfd6adb/c.html",
+          "title": "谨防冒名诈骗 国家数据集团发布风险提示",
+          "url": "https://www.news.cn/politics/20261206/ce9a43a6155d4ae9b943eedc1a449d3c/c.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "山东枣庄翼云机场正式通航",
-          "url": "https://www.news.cn/local/20261206/145a0717345a4bd8a75137948ba647b0/c.html",
+          "title": "2026腾冲科学家论坛：嘉宾共话AI发展新机遇",
+          "url": "https://www.news.cn/tech/20261206/49a3ac71f0d14553aaeb2d88d4fd768a/c.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "云南与台湾书画艺术交流活动在台北举办",
-          "url": "https://www.news.cn/20261206/e012c9ba55a04f1c9a9986ad4da89777/c.html",
+          "title": "“薪火”红色宣讲团迎来新成员",
+          "url": "https://www.news.cn/photo/20261206/7d9a52e51f0542a69c777cf5c29a9454/c.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "“国社之镜·世纪光影”城市主题展暨“中国之夜”对话会在德国举行",
-          "url": "https://www.news.cn/world/20261205/c617a56a9bb34885a9740fd5358667ea/c.html",
+          "title": "“轨道上的京津冀”标志性工程，新站、新车首探",
+          "url": "https://www.news.cn/20261206/5b5ba3fc10e44d148d9842a819216fb6/c.html",
           "summary": "",
           "time": ""
         },
@@ -114,20 +114,20 @@
           "time": ""
         },
         {
-          "title": "单机容量最大冲击式水电机组转轮在西藏完成安装",
-          "url": "https://www.news.cn/local/20261206/3b30632233594d56b356783c61faa453/c.html",
+          "title": "公安部原党委委员、副部长孟庆丰接受审查调查",
+          "url": "https://www.news.cn/legal/20261206/95c1ef25be3a400a96d2c3a502e8c9af/c.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "迎降雪 北京做好城市运行保障",
-          "url": "https://www.news.cn/local/20261206/f348162cffcd4ef2a91f035e94d7b991/c.html",
+          "title": "粤台博士服务团在广州成立",
+          "url": "https://www.news.cn/20261206/0888424247694f4380c44f11dcde8764/c.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "西渝高铁华蓥山隧道贯通",
-          "url": "https://www.news.cn/local/20261206/16f9ac8e9f5548f3be48fd684723c47f/c.html",
+          "title": "国乒11战全胜实现混团世界杯四连冠",
+          "url": "https://www.news.cn/sports/20261206/f740419a3b6c45148c74a6ca21c73763/c.html",
           "summary": "",
           "time": ""
         }
@@ -168,8 +168,8 @@
           "time": ""
         },
         {
-          "title": "世界最快！CR450动车组完成设计定型",
-          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261206_3321185.shtml",
+          "title": "我国为重复使用火箭设立标准体系",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261206_3321367.shtml",
           "summary": "",
           "time": ""
         },
@@ -180,8 +180,8 @@
           "time": ""
         },
         {
-          "title": "我国专精特新“小巨人”企业超1.9万家",
-          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261206_3321219.shtml",
+          "title": "“算力金属”需求爆发，价格大涨350%",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261206_3321223.shtml",
           "summary": "",
           "time": ""
         },
@@ -192,8 +192,8 @@
           "time": ""
         },
         {
-          "title": "“算力金属”需求爆发，价格大涨350%",
-          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261206_3321223.shtml",
+          "title": "我国专精特新“小巨人”企业超1.9万家",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261206_3321219.shtml",
           "summary": "",
           "time": ""
         }
