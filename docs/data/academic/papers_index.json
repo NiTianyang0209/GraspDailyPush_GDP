@@ -20118,6 +20118,1088 @@
     "is_new": false
   },
   {
+    "id": "ES&T-2026-12-5-Repurposing-Bromate-as-a-Radical-Precurs",
+    "title": "Repurposing\nBromate as a Radical Precursor to Accelerate\nOrganic Micropollutant Removal under Far-UVC (222 nm) Irradiation",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Boqiang Li",
+      "Chao Hai",
+      "Tian-Yang Zhang",
+      "Bin Xu"
+    ],
+    "doi": "10.1021/acs.est.6c14488",
+    "link": "https://doi.org/10.1021/acs.est.6c14488",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Bromate (BrO3–) and trace organic micropollutants (OMPs) in drinking water pose carcinogenic and other chronic health risks yet are often poorly removed by conventional treatment. This study demonstrates that far-UVC irradiation at 222 nm enables efficient BrO3– abatement while simultaneously generating reactive radicals that accelerate OMP degradation. At a fluence of 2448 mJ cm–2, 222 nm irradiation removed 85.5% of BrO3–, whereas removal at 254 nm was negligible. In the presence of 2.0 μM BrO3–, kinetic modeling evaluated with probe experiments predicted irradiance-normalized steady-state concentrations of HO•, BrO•, and Br• as 3.67 × 10–13, 8.20 × 10–11, and 3.33 × 10–13 M cm2 mW–1, respectively. Bicarbonate, dissolved organic matter, and nitrate inhibited BrO3– photolysis, while nitrate concurrently promoted HO• production via its own photolysis. The kinetic model, validated with seven representative OMPs, predicted that UV222/BrO3– degraded 9 of 32 OMPs faster than UV254/H2O2 in pure water, although its mean fluence-based rate constant was 28.8% lower. In drinking water, this mean increased 2.60-fold, mainly through HO• and CO3•– from nitrate photol",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-5",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-5-Pore-Structure-Drives-Air-Water-Interfac",
+    "title": "Pore Structure Drives\nAir–Water Interfacial\nRetention and PFAS Transport",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Yang Rong",
+      "Chaymae El Marga",
+      "Valentin Grenier",
+      "Muhammad Usman",
+      "Isabelle Bihannic",
+      "Joris Heyman",
+      "Tanguy Le Borgne",
+      "Jean-François Boily",
+      "Khalil Hanna"
+    ],
+    "doi": "10.1021/acs.est.6c10376",
+    "link": "https://doi.org/10.1021/acs.est.6c10376",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Adsorption at the air–water interface (AWI) is a key control on PFAS mobility in the vadose zone, yet the coupled effects of pore architecture and hydrodynamics remain poorly constrained. Here, we investigate PFOS/PFOA transport through unsaturated porous media with contrasting grain-size distributions (coarse, fine, and mixed) across flow rates of 0.1–1.0 mL min–1, and further examine the roles of electrolyte composition and goethite-coated sand (GCS). PFOS exhibited greater retention than PFOA, with pronounced grain-size dependence and maximum retention in fine and mixed media. Pore-scale X-ray microcomputed tomography revealed air–water interfacial areas (Aai) of 1.99, 16.1, and 7.97 mm–1 for coarse, fine, and mixed sands, respectively, indicating that finer grains and greater pore-scale heterogeneity fragment the gas phase and increase Aai. Tracer experiments independently evidenced transport limitations in fine and mixed media, supporting enhanced nonequilibrium mass transfer associated with heterogeneous air clusters structures. Both AWI (Kai-app) and solid–water interface (SWI; Ksi) retention parameters exhibited Péclet-number dependence. However,",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-5",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-5-Real-World-Emissions-at-Sea-and-in-Port-",
+    "title": "Real-World Emissions\nat Sea and in Port from Tier\nIII-Compliant Ocean-Going Vessels",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Thomas W.A. Eckel",
+      "Ryan W. Drover",
+      "J. Wayne Miller",
+      "David R. Cocker"
+    ],
+    "doi": "10.1021/acs.est.6c05097",
+    "link": "https://doi.org/10.1021/acs.est.6c05097",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Most pollution from ocean-going ships occurs far from where people live. However, some ports have nitrogen oxide (NOx) pollution that raises local ozone levels, making the air unhealthy. The International Maritime Organization (IMO) set Tier III NOx emission limits about 85% below those for ships without controls. Real-time emissions, engine parameters, and locations for two ships were recorded as they sailed the open sea, near coastal cities, and into ports. The results showed the engines met the Tier III limit within the Emission Control Area (ECA) and the Tier II limit outside the ECA when operating above 25% power. However, below 25% power, where no certification for emissions exists, the NOx emission rate reached 23 g kW–1h–1, 7 times the Tier III limit. Predicting emission factors during low-load operation remains difficult due to limited data, especially before and after emission control devices are deactivated. These findings highlight the urgent need for more real-time data on engine performance, pollutant concentrations, and vessel locations. Such data are critical for developing low-power emission standards to achieve the intended health benefi",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-5",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-5-Engineering-a-Photosynthetic-Marine-Micr",
+    "title": "Engineering a Photosynthetic\nMarine Microalga into\na Living Biocatalyst for Continuous Polyethylene Terephthalate (PET)\nDegradation",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Ji Won Kim",
+      "Quynh-Giao Tran",
+      "Hong Il Choi",
+      "Youngshin Park",
+      "Ami Rho",
+      "Jin-Ho Yun",
+      "Dae-Hyun Cho",
+      "Dong-Yun Choi",
+      "Hee-Sik Kim",
+      "Yong Jae Lee"
+    ],
+    "doi": "10.1021/acs.est.6c11387",
+    "link": "https://doi.org/10.1021/acs.est.6c11387",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Engineered plastic-degrading microorganisms are typically evaluated by their ability to depolymerize plastics, yet whether these engineered traits translate into stable physiological performance and measurable biological outcomes remains largely unexplored. Here, we engineered the marine microalga Nannochloropsis salina to secrete polyethylene terephthalate hydrolase (PETase), establishing a photosynthetic living biocatalyst for polyethylene terephthalate (PET) degradation. Passage through the algal secretory pathway introduced N-linked glycosylation, enhancing PETase stability across temperature, pH, and salinity conditions while preserving catalytic activity. Concentrated culture supernatant from the secreted-expression strain (Ns-PETaseS2) produced 1595.0 ± 121.8 μM terephthalic acid (TPA) within 72 h. Under prolonged cultivation with 500 mg/L micro-PET, the engineered strain continuously secreted PETase and accumulated measurable amounts of mono(2-hydroxyethyl) terephthalate (MHET) and TPA, without compromising biomass production. PETase activity against PET films was also demonstrated. In a simplified food-web microcosm, Tigriopus japonicus exposed t",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-5",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-5-Event-Based-Attribution-of-Ship-Emitted-",
+    "title": "Event-Based Attribution\nof Ship-Emitted Vanadium-Rich\nParticles and Their Influence on Coastal Aerosols in the Southern\nBaltic Sea",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Guanzhong Wang",
+      "Ronny Badeke",
+      "Heinrich Ruser",
+      "Julian Schade",
+      "Johannes Passig",
+      "Ralf Zimmermann",
+      "Günther Dollinger",
+      "Thomas Adam"
+    ],
+    "doi": "10.1021/acs.est.6c10921",
+    "link": "https://doi.org/10.1021/acs.est.6c10921",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Ship emissions remain an important source of pollution. Attributing individual plumes of chemically distinct particles to particular ships after long-distance transport remains challenging. During a field campaign at a remote southern Baltic Sea site located 20–40 km from major shipping lanes, individual particles were chemically characterized using single-particle mass spectrometry. Vanadium-rich (V-rich) particles associated with heavy fuel oil (HFO) combustion were identified using a deep learning classifier. During the eight-day evaluation period, a total of 40 HFO-associated V-rich particle events (HFO-events) were identified. Daily V-rich particle number fractions were 0.3–5.8%, whereas event-based fractions during individual HFO-events reached up to 48%. Although these HFO-events occupied only 7.8% of the period, they accounted for 73.5% of all V-rich particles, with a V-rich particle count rate 34-fold higher than that during nonevent periods. Application of a Reverse Search Model integrating ship transponder and wind data to these events identified 112 offshore passages involving 70 candidate ships. Plume dispersion simulations were spatiotempora",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-5",
+    "is_new": true
+  },
+  {
+    "id": "ENER-2026-12-4-Price-Based-Carbon-Policy-with-Energy-St",
+    "title": "Price-Based Carbon Policy with Energy Storage",
+    "journal": "Energy Journal",
+    "publisher": "SAGE",
+    "authors": [
+      "Afzal S. Siddiqui",
+      "Ramteen Sioshansi"
+    ],
+    "doi": "10.1177/01956574261473491",
+    "link": "https://doi.org/10.1177/01956574261473491",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Policymakers are contending with designing mechanisms to decarbonize electricity systems. Economic theory suggests that, subject to structural assumptions, price-based mechanisms can be economically efficient means of achieving such goals. This paper examines the interplay among price-based carbon policy, market structure, and energy storage. Using a stylized two-period model and a Stackelberg framework, we compare a first-best central-planning solution to market outcomes if there is a perfectly competitive generation sector or if market power is exercised by the carbon-based-generation sector. A price-based mechanism can signal the social cost of carbon to carbon-based generation by increasing the private cost of emissions equally during all time periods. However, it distorts the incentives for efficient energy-storage use\n                    vis-à-vis\n                    a first-best central-planning outcome. Interestingly, this distortion persists even with a perfectly competitive electricity-supply sector, as energy-storage output shifts toward the off-peak period. Somewhat counterintuitively, a market structure wherein carbon-based generation exercises market power can yield a",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-4",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-4-Mapping-Contaminants-of-Emerging-Arctic-",
+    "title": "Mapping Contaminants\nof Emerging Arctic Concern in\nthe High Arctic Snow: Evaluating Local Emission Impacts in Longyearbyen,\nNy-Ålesund, and the Austfonna Ice Cap",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Matteo Feltracco",
+      "Beatrice Ulgelmo",
+      "Adam Nawrot",
+      "Mats P. Björkman",
+      "Elisabeth Isaksson",
+      "Geir Moholdt",
+      "Satu Innanen",
+      "Barbara Jóźwiak",
+      "Andrea Spolaor",
+      "Federico Scoto",
+      "Guorui Liu",
+      "Tommaso Tesi",
+      "Andrea Gambaro",
+      "Elena Barbaro"
+    ],
+    "doi": "10.1021/acs.est.6c10749",
+    "link": "https://doi.org/10.1021/acs.est.6c10749",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  The rapid expansion of human activities in the High Arctic is introducing new Contaminants of Emerging Arctic Concern (CEACs) into the environment, posing unidentified risks to polar ecosystems. This study presents a spatial investigation of 46 target compounds, including benzothiazoles (BTHs), benzotriazoles (BTRs), and substituted diphenylamine antioxidants (SDPAs) in the surface snow of the Svalbard archipelago, from the urban villages of Longyearbyen and Ny-Ålesund to the remote Austfonna ice cap. Utilizing ultra high-performance liquid chromatography coupled with tandem mass spectrometry (UHPLC-MS/MS), we identified a contamination footprint dominated by the tire-wear marker 2-benzothiazole-sulfonic acid (2-SO3H-BTH), which reached concentrations up to about 5000 ng L–1 in Longyearbyen. Our results reveal a sharp decay in concentrations with increasing distance from traffic hubs, yet 2-SO3H-BTH and 1,3-diphenylguanidine (DPG) were detected even in the most remote glacial sites. By using nonexhaust vehicle markers a proxy for the emission, this work provides critical insights into the shifting landscape of Arctic pollution, highlighting that local inf",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-4",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-4-Solar-UVA-and-Atmospherically-Relevant-O",
+    "title": "Solar UVA and Atmospherically\nRelevant Ozone Modulate\nAirborne Influenza Virus Persistence in Respiratory-Relevant Matrices",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Yaohao Hu",
+      "Shuyi Peng",
+      "Juying Lin",
+      "Baichuan Gou",
+      "Guohua Zhang",
+      "Tao Wang",
+      "Xinyu Huang",
+      "Wei Sun",
+      "Jianwei Dai",
+      "Zongbo Shi",
+      "Xinming Wang",
+      "Ping’an Peng",
+      "Xiaoye Zhang",
+      "Xinhui Bi"
+    ],
+    "doi": "10.1021/acs.est.6c11026",
+    "link": "https://doi.org/10.1021/acs.est.6c11026",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Airborne viral persistence shapes respiratory disease transmission; however, the impact of atmospheric stressors on viruses within complex respiratory aerosols remains poorly understood. Here, we reveal the effects of solar ultraviolet-A (UVA) radiation and atmospherically relevant ozone (O3), two ubiquitous yet overlooked factors, on aerosolized influenza A virus (IAV) infectivity across diverse aerosol matrices. We show that both stressors rapidly impair IAV infectivity in simulated low-protein aerosols generated from a 2% fetal bovine serum (FBS) matrix, achieving 90%–99% infectivity loss within 1–2 h of UVA exposure and within 0.5 h of exposure to 100–200 ppb O3. In contrast, protein-rich matrices, including 28.5% FBS, 0.1% and 0.5% mucin-supplemented formulations, and simulated lung fluid, substantially protected IAV in aerosols against these damages. RNase accessibility analysis indicates that inactivation induced by both stressors is primarily associated with compromised virion structural integrity (e.g., the envelope and nucleocapsid) rather than extensive genomic degradation, whereas elevated organic content helps maintain virion integrity. This ",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-4",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-4-Strong-Disparities-in-Projected-Ecotoxic",
+    "title": "Strong\nDisparities in Projected Ecotoxicological Risks\nfrom Pharmaceuticals in German Rivers: Implications for the EU’s\nRecast Urban Wastewater Treatment Directive and the Zero Pollution\nAmbition by 2050",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Shixue Wu",
+      "Wenyu Yang",
+      "Peter Krebs",
+      "Rohini Kumar"
+    ],
+    "doi": "10.1021/acs.est.6c11491",
+    "link": "https://doi.org/10.1021/acs.est.6c11491",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Pharmaceutical residues increasingly threaten aquatic ecosystems and the EU’s 2050 Zero Pollution ambition. However, how hydroclimatic and socioeconomic change, together with evolving pharmaceutical consumption patterns, will shape future riverine pollution remains unclear. Here, using a spatially refined modeling framework that integrates pharmaceutical consumption, wastewater treatment removal, in-stream decay, and transport, we project pollution from five pharmaceuticals and associated aquatic risks at 1-km river resolution across Saxony, Germany, by the 2050s, under contrasting climate emissions and socioeconomic futures (SSP–RCP combinations) and treatment upgrades mandated by the recast Urban Wastewater Treatment Directive (UWWTD). We identify pronounced disparities in future pharmaceutical concentrations and ecological risks across policy and climate pathways. Under the high-emission scenario without policy interventions, median pharmaceutical concentrations change from −87% (sulfamethoxazole) to 200% (gabapentin) relative to the 2010s baseline, whereas policy interventions result in changes ranging from −53% (carbamazepine) to −14% (metformin). Th",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-4",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-4-Neonicotinoid-Insecticides-in-Aquatic-an",
+    "title": "Neonicotinoid Insecticides\nin Aquatic and Engineered\nWater Systems: From Parent Compounds to Transformation-Driven Exposure",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Jiayan Ding",
+      "Yong Huang",
+      "Peishuai Gong",
+      "Boyu Chen",
+      "Jihong Xu",
+      "Lin Li",
+      "Lushi Lian"
+    ],
+    "doi": "10.1021/acs.est.6c12383",
+    "link": "https://doi.org/10.1021/acs.est.6c12383",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Environmental assessments of neonicotinoid insecticides (NEOs) have traditionally focused on parent compounds, with their relevance defined by application patterns, persistence, occurrence, and toxicity. However, field occurrence studies, drinking-water and wastewater surveys, and treatment studies demonstrate that this parent-centric perspective is insufficient for systematically assessing the environmental fate and risks of NEOs. Transformation of parent NEOs occurs in soils, surface waters, biota, drinking-water treatment plants (DWTPs), wastewater treatment plants (WWTPs), and advanced oxidation processes (AOPs). The resulting transformation products (TPs) may exhibit mobility, persistence, receptor-binding activity, treatability, and analytical detectability that differ from those of the parent compounds. This Review integrates evidence on the fate of parent NEOs and their TPs across soil reservoirs, aquatic environments, and engineered water systems. We compile occurrence data, soil transformation assays, process-based evaluations of DWTPs and WWTPs, high-resolution mass spectrometry suspect-screening data sets, and mechanistic studies of AOPs to in",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-4",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-4-Global-Levels--Profiles--and-Toxicity-of",
+    "title": "Global Levels, Profiles,\nand Toxicity of Environmental\nContaminants in Human Breast Milk",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Xueting Yan",
+      "Jinhuo Li",
+      "Rui Liu",
+      "Xiandeng Hou",
+      "Yi Lv"
+    ],
+    "doi": "10.1021/acs.est.6c07982",
+    "link": "https://doi.org/10.1021/acs.est.6c07982",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Human breast milk represents optimal nutrition for infants but can also serve as a bioindicator of maternal exposure to environmental pollutants. Although contaminants in breast milk have been widely reported, a global synthesis of their levels, profiles, mixture toxicity, and health risks is still incomplete. This Review offers a comprehensive overview of toxic metals, microplastics (MPs), and persistent organic pollutants (POPs) in human breast milk across the world in recent years. We summarize regional distribution patterns, temporal trends, and key exposure sources such as diet, industrial pollution, smoking, and consumer products. We further clarify the molecular mechanisms underlying developmental toxicity, neurotoxicity, endocrine disruption, immunotoxicity, and reproductive impairment in infants. Notably, coexposure to mixed pollutants not only influences their properties but also gives rise to complex toxic effects. Despite the potential exposure to pollutants, the health benefits of breastfeeding far outweigh the associated risks, according to the current epidemiological consensus. Finally, we emphasize critical knowledge gaps, including the ab",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-4",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-4-Transport-Regulated-Ammonium-Rejection-i",
+    "title": "Transport-Regulated\nAmmonium Rejection in Electrically\nAssisted Reverse Osmosis through Spacer Reprogramming",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Ke-Xin Yuan",
+      "Heng Zhao",
+      "Yi Zhou",
+      "Siying Xiang",
+      "Zongyao Zhou",
+      "Wei Wang",
+      "Seunghyun Weon",
+      "Jun Ma",
+      "Xian Bao"
+    ],
+    "doi": "10.1021/acs.est.6c11434",
+    "link": "https://doi.org/10.1021/acs.est.6c11434",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Limited ammonium (NH4+) rejection by conventional polyamide reverse osmosis (RO) membranes challenges wastewater reuse. Electrically assisted RO (EARO), using conductive feed spacers and permeate carriers as electrodes, can oppose NH4+ transport through a reverse electric field, but a voltage dilemma persists. Low voltages provide insufficient rejection enhancement, whereas higher voltages increasingly couple apparent removal to Faradaic-assisted conversion, introducing energy and reaction-related penalties. Here, we reprogrammed the feed-spacer cathode with an activated carbon/poly(acrylic acid) (PAA) composite to enhance NH4+ rejection at low voltage. NH4+ rejection increased from 94.19% at 0 V to 99.01% at 2.0 V, while water permeability changed modestly. Permeate nitrogen speciation, residual chlorine analyses, and electrochemical measurements identified a transport-regulation-dominated window at 0–2.0 V, a Faradaic transition at 2.5 V, and a reaction-assisted regime at 3.0–3.5 V. Mechanistic analyses attributed enhanced NH4+ rejection to a direction-dependent electrical contribution and a proposed PAA-associated interfacial enhancement. The system ma",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-4",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-4-Organophosphate-Esters-Induce-Glycerolip",
+    "title": "Organophosphate\nEsters Induce Glycerolipid/Glycerophospholipid\nMetabolism Dysregulation in Zebrafish Larvae",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Chengqian Liang",
+      "Yujun Liu",
+      "Huiling Yang",
+      "Zirui Gao",
+      "Na Zheng",
+      "Yuxi Zhou",
+      "Yongyong Guo",
+      "Xiongjie Shi",
+      "Jian Han",
+      "Bingsheng Zhou"
+    ],
+    "doi": "10.1021/acs.est.6c13357",
+    "link": "https://doi.org/10.1021/acs.est.6c13357",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Organophosphate esters (OPEs) are implicated as metabolic disruptors, yet their lipid metabolism-disrupting effects and underlying mechanisms remain elusive. To enable efficient high-throughput screening and mechanism exploration, we established a New Approach Methodologies (NAMs) framework integrating high-throughput morphological profiling, artificial intelligence (AI)-assisted molecular docking, lipidomics, and wet-lab pathway/target validation. Zebrafish embryos were exposed to nine common OPEs. High-throughput imaging and biochemical assays revealed altered yolk absorption and critical lipid levels; AI-assisted docking against lipid metabolism-related proteins predicted binding propensities; subsequently, hierarchical clustering of these integrated profiles classified the nine OPEs into three groups, suggesting mechanistic diversity. To dissect this diversity, three representative OPEs (TCEP, EHDPP, and BDP) were selected for in-depth analysis. Integrative lipidomics and docking-based pathway analysis identified glycerolipid and glycerophospholipid metabolism as commonly affected core pathways. BioPAN further resolved that TCEP, EHDPP, and BDP, respe",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-4",
+    "is_new": true
+  },
+  {
+    "id": "ENER-2026-12-3-What-Type-of-Policy-Instruments-May-Be-R",
+    "title": "What Type of Policy Instruments May Be Required to Ensure the Investability and Long-Term Economic Viability of UK Tidal Range Schemes?",
+    "journal": "Energy Journal",
+    "publisher": "SAGE",
+    "authors": [
+      "Karen Turner",
+      "Max Munday",
+      "Christian Calvillo",
+      "Long Zhou",
+      "Stephen Duah Agyeman"
+    ],
+    "doi": "10.1177/01956574261506137",
+    "link": "https://doi.org/10.1177/01956574261506137",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Research has examined the potential for large scale tidal range schemes (TRS) across the UK to play a role in delivering flexibility and security in low carbon energy supply. This includes research exploring the value of schemes in terms of providing additional ancillary services to the National Grid. The 2017 Hendry Review commissioned by the UK Government recognised that TRS could help address energy security and decarbonisation goals, with potential domestic supply-chain development benefits. However, TRS in the UK remain at pre-development phases. A critical barrier is ensuring investability given the very high capital requirements and long asset lifetimes. A linked issue surrounds the electricity generation costs from such schemes and how policy support might evolve in ways that give private sector developers confidence in returns set against the very significant capital requirements. Our paper reviews the means through which UK Government supports large-scale capital-intensive renewables projects. It then questions whether approaches such as the Contract for Difference (CfD), Regulated Asset Base (RAB) and Capacity Market (CM) are suitable in the case of large tidal range sch",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-3",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-3-Bulk-to-Surface-Electronic-Coupling-Medi",
+    "title": "Bulk-to-Surface\nElectronic Coupling Mediated by Tunnel-Confined\nAg Atomic Chains for Humidity-Resilient Ozone Decomposition",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Ming Ouyang",
+      "Ying Yan",
+      "Chuying Qiu",
+      "Yuxin Hou",
+      "Ning Wang",
+      "Lei Liu",
+      "Wenbin Yu",
+      "Juxia Xiong",
+      "Peng Liu",
+      "Mingli Fu",
+      "Daiqi Ye"
+    ],
+    "doi": "10.1021/acs.est.6c13741",
+    "link": "https://doi.org/10.1021/acs.est.6c13741",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Catalytic ozone removal from humid indoor air is essential for protecting human health, yet manganese oxides often deactivate rapidly because H2O persistently occupies reaction sites and peroxide intermediates accumulate during O3 decomposition. Here, tunnel-confined Ag atomic chains were constructed within the one-dimensional tunnels of α-MnO2 by K+–Ag+ ion exchange, enhancing the surface Lewis acid–base properties. These Lewis sites preferentially capture and activate O3 in the presence of H2O. Meanwhile, the intrinsically conductive Ag atomic chains are electronically coupled to the MnO2 framework, establishing a bulk charge relay that promotes peroxide intermediate conversion and active-site regeneration. Their cooperation effectively suppresses persistent coverage by H2O/OH and oxygen-containing intermediates under humid conditions. Consequently, at 75% relative humidity and a weight hourly space velocity of 1200 L·g–1·h–1, Ag-MnO2 maintained nearly complete removal of 40 ppm of O3 after 100 h of continuous operation, in sharp contrast to the rapid deactivation of MnO2. This work establishes a bulk-to-surface electronic coupling strategy integrated w",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-3",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-3-Secondary-Organic-Aerosols-Drive-CCN-Var",
+    "title": "Secondary Organic\nAerosols Drive CCN Variability in\nthe Sub-Arctic Marine Boundary Layer",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Yangmei Zhang",
+      "Junying Sun",
+      "Mao Du",
+      "Manuel Dall’Osto",
+      "Congbo Song",
+      "Donna T. Sueper",
+      "Manjula R. Canagaratna",
+      "James Brean",
+      "Yuqing Dai",
+      "Vipul Lal Chandani",
+      "Mingxi Yang",
+      "Eiko Nemitz",
+      "Anna Callaghan",
+      "James D. Lee",
+      "David C.S. Beddows",
+      "Ben Langford",
+      "William J. Bloss",
+      "Roy M. Harrison",
+      "Darrel Baumgardner",
+      "Xiaomi Teng",
+      "Weijun Li",
+      "Zongbo Shi",
+      "Douglas R. Worsnop"
+    ],
+    "doi": "10.1021/acs.est.6c08750",
+    "link": "https://doi.org/10.1021/acs.est.6c08750",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  The Arctic is warming about two to four times faster than the global average, driving rapid environmental change, including sea-ice loss. These changes may affect the sources and abundance of cloud condensation nuclei (CCN), with consequences for cloud formation, radiative effects, and climate feedbacks. Yet the processes controlling Arctic CCN remain poorly constrained, limiting confidence in future Arctic cloud and climate projections. Here we present shipborne measurements in the Davis Strait and Labrador Sea to show the influence of secondary organic aerosol (OA) on CCN variability. Our observations showed that fine particle mass is dominated by organic aerosol (42%), followed by sea salt (36%) and sulfate (17%), with approximately 95% of the organic fraction attributable to secondary formation processes. Low-volatile oxygenated organic aerosol (LVOA) is pervasive across the region, indicating a widespread aged aerosol reservoir. We further identify a fatty acid-related OA (FOA) component, most abundant near the marginal ice zone, which is decoupled from both primary sea spray and marine biogenic tracers (methanesulfonate and chlorophyll a), indicatin",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-3",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-3-Making-Time-Explicit-in-Quantitative-Adv",
+    "title": "Making Time Explicit\nin Quantitative Adverse Outcome\nPathway Modeling: A Selection-Aware Workflow for Integrating Evidence\nfrom New Approach Methodologies",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Maria T. Hultman",
+      "Yang Cao",
+      "Jan Thomas Rundberget",
+      "Maria Christou",
+      "Prem Chand",
+      "Hongling Liu",
+      "You Song"
+    ],
+    "doi": "10.1021/acs.est.6c13559",
+    "link": "https://doi.org/10.1021/acs.est.6c13559",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Quantitative adverse outcome pathways (qAOPs) link upstream perturbation magnitude and timing to downstream outcomes, supporting toxicity prediction with reduced animal testing. Yet qAOPs built from asynchronous in vivo or new approach methodology (NAM) data rarely evaluate whether end point-specific observation times alter inference. We developed a selection-aware workflow utilizing NAM data for quantifying an endorsed AOP (#263) and its branch (#264) linking mitochondrial uncoupling to growth inhibition, treating time as a design variable. Temporal- and concentration–response data were generated in zebrafish liver cells exposed to the model uncoupler, carbonyl cyanide m-chlorophenyl hydrazone. Sequential piecewise structural equation models evaluated 155 temporally admissible qAOP network configurations, with selection repeated within held-out-concentration validation. Compared with common-time profiles, temporal flexibility improved prediction of adenosine triphosphate (ATP) depletion and decreased cell proliferation, and reduced whole-network error. Benefits were target-specific: no 24 h cell-population-growth strategy predicted held-out responses use",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-3",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-3-Aerosol-Phase-Aging-Drives-Nanoplastic-B",
+    "title": "Aerosol-Phase Aging\nDrives Nanoplastic Bioadhesion\nand Triggers a Toxicological Cascade Compromising Plant Fitness and\nNutritional Composition",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Yingxin Chen",
+      "Yue Zhao",
+      "Jason C. White",
+      "Shengyao Ye",
+      "Willie J. G. M. Peijnenburg",
+      "Hao Qiu"
+    ],
+    "doi": "10.1021/acs.est.6c13180",
+    "link": "https://doi.org/10.1021/acs.est.6c13180",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Airborne nanoparticles (NPs) are pervasive global pollutants, yet their interactions with terrestrial plants remain poorly understood, particularly under realistic atmospheric aging conditions. To bridge this gap, an integrated aerosol simulation system was constructed to elucidate the atmospheric photoaging trajectories and consequent biological impacts of polystyrene (PS) NP aerosols. Atmospheric aging reduced the physical particle size while leaving the mobility size unchanged, increased surface roughness, and enhanced hydrophilicity in PS aerosols. Atomic force microscopy (AFM) quantitatively demonstrated that aged PS exhibits significantly stronger adhesion forces to leaf waxes, enhancing the phyllosphere retention. This increased interfacial affinity facilitated greater plant uptake and internalization in the cherry radish. Exposure to PS aerosols disrupted cuticular leaf wax barriers, induced oxidative stress, and suppressed the photosynthetic efficiency. Plants activate multilayered defenses, including the regulation of antioxidant enzymes, changes in hormone levels, and the reallocation of energy resources. Biomass was maintained, but the concent",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-3",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-3-Ozone-Exposure-Inhibits-Testicular-Stero",
+    "title": "Ozone Exposure Inhibits\nTesticular Steroid Hormone\nProduction through Repressing Histone H3K4 Methylation: An Integrated\n                    <i>In Vivo</i>\n                    ,\n                    <i>In Vitro</i>\n                    and Human Study",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Yan-Yang Lu",
+      "Li He",
+      "Weizhen Hua",
+      "Lu Lu",
+      "Wanqing Zhu",
+      "Song Xu",
+      "Zhenbin Che",
+      "Yuting Qiao",
+      "Zhonghua Lu",
+      "Meiping Tian",
+      "Qiansheng Huang",
+      "Jie Zhang",
+      "Qingyu Huang",
+      "Hong He"
+    ],
+    "doi": "10.1021/acs.est.6c08223",
+    "link": "https://doi.org/10.1021/acs.est.6c08223",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Ozone (O3) exposure is epidemiologically linked to male reproductive dysfunction. However, the epigenetic mechanisms underlying O3-induced male reproductive toxicity have not yet been elucidated by experimental evidence. This study investigated how exposure to environmentally relevant concentrations of O3 influence testicular steroidogenesis through histone modifications in mice, cells, and humans. We found that O3 triggered pulmonary oxidative stress and inflammation, which spread systemically to the testis. Notably, O3 reduced progesterone and testosterone levels. Epigenetically, histone H3K4me1/2/3, critical for gene activation, were decreased in mouse testis after O3 exposure. ChIP-PCR analysis further confirmed the reduced H3K4me1/2/3 levels at Star, Cyp11a1, and Cyp17a1 promoters. Moreover, in vitro studies demonstrated that O3-induced oxidative stress and inflammation in lung cells downregulated key steroidogenic proteins, and reduced steroid hormone levels in cocultured Leydig cells through repressing H3K4me1/2/3. Consistently, an exploratory male cohort study showed that H3K4me1/3 were negatively associated with O3 exposure and positively with st",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-3",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-2-Chemical-Free-Electrochemical-Recovery-o",
+    "title": "Chemical-Free\nElectrochemical Recovery of Nickel and\nNitrogen from Acidic Nickel-Plating Wastewater",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Zichao Lin",
+      "Zhiwei Feng",
+      "Dejian Li",
+      "Yongbing Xie",
+      "Yizhuo Yang",
+      "Jianyi Zhou",
+      "Lele Tu",
+      "Chunhua Feng"
+    ],
+    "doi": "10.1021/acs.est.6c13768",
+    "link": "https://doi.org/10.1021/acs.est.6c13768",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Acidic nickel (Ni)-plating wastewater generated from HNO3-based cleaning contains high concentrations of Ni2+ and nitrate (NO3–), yet conventional alkaline precipitation-biological denitrification is chemical-intensive and fails to fully recover their resource value. Here, a chemical-free electrochemical strategy is proposed for simultaneous Ni and nitrogen (N) recovery by directly harnessing wastewater-intrinsic Ni2+ as the catalyst precursor. In situ electrodeposition constructs a Ni/Ni(OH)2 catalytic layer that promotes NO3– reduction to NH4+, while cathodically generated OH– concurrently drives Ni2+ precipitation as Ni(OH)2. The optimized cathode achieved 95.9% NO3– removal, 98.4% NH4+-N selectivity, and approximately 99.9% Ni removal within 6 h. Structural characterization, electrochemical analyses, electron paramagnetic resonance, quenching experiments, and density functional theory calculations identified H*-mediated indirect electron transfer as the dominant NO3– reduction pathway, arising from the complementary functions of Ni and Ni(OH)2 domains. A modular continuous-flow system maintained effective treatment over 28 days and recovered Ni and N ",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-2",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-2-Closing-the-Fluorine-Loop--Evaluating-PF",
+    "title": "Closing\nthe Fluorine Loop: Evaluating PFAS-Containing\nWaste Streams Using a Stream-Specific Decision Framework",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Zhiyong Zhao",
+      "Weitao Liu",
+      "Pengfei Wang",
+      "Sihui Zhan"
+    ],
+    "doi": "10.1021/acs.est.6c13264",
+    "link": "https://doi.org/10.1021/acs.est.6c13264",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-2",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-2-Residual-Disinfectant-Effects-Govern-Vir",
+    "title": "Residual Disinfectant\nEffects Govern Viral Decay Dynamics\nvia Chemical and Surface-Mediated Mechanisms",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Akinobu Sai",
+      "Ryohei Hirose",
+      "Hajime Miyazaki",
+      "Taku Kano",
+      "Takumi Minamiyama",
+      "Tomohisa Takagi",
+      "Takaaki Nakaya"
+    ],
+    "doi": "10.1021/acs.est.6c08217",
+    "link": "https://doi.org/10.1021/acs.est.6c08217",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Residual disinfectant effects (RDE) on environmental surfaces may influence viral persistence and contact transmission risk. However, standardized methods are not designed to capture short-term antiviral RDE under practical postapplication conditions. In this study, we developed a quantitative framework to evaluate viral RDE based on survival time reduction derived from viral decay kinetics on disinfectant-treated surfaces. Glass and poly(vinyl chloride) surfaces were treated with representative disinfectants and, after drying, inoculated with influenza A virus (IAV; enveloped virus) and feline calicivirus (nonenveloped virus). Viral survival time was estimated from decay curves, and the survival time reduction rate was used as a quantitative indicator of RDE. Sodium hypochlorite (5000 ppm) exhibited a strong but transient RDE that was absent at 4 h, consistent with the loss of residual free chlorine. In contrast, benzalkonium chloride and chlorhexidine gluconate showed sustained RDE against IAV, corresponding to their persistent surface retention. Notably, reductions in viral survival were also observed without intrinsic antiviral activity and coincided ",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-2",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-2-Patterns-and-Mechanisms-of-Peroxo-Bond-C",
+    "title": "Patterns and Mechanisms\nof Peroxo Bond Cleavage in\nPhotoactivation of Persulfates",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Le Zhao",
+      "Juncong Zou",
+      "Dexin Wang",
+      "Chunping Yang",
+      "Shanying He"
+    ],
+    "doi": "10.1021/acs.est.6c13225",
+    "link": "https://doi.org/10.1021/acs.est.6c13225",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Photoactivated persulfate-based advanced oxidation processes (PS-AOPs) effectively degrade refractory organic contaminants, yet a mechanistic consensus on how the peroxo bond (−O–O−) in peroxydisulfate and peroxymonosulfate polarizes and cleaves remains elusive. This review addresses this gap by establishing peroxo bond scission as the unifying mechanistic coordinate of PS-AOPs. The intrinsic properties and photoinduced interfacial polarization of the peroxo bond were defined, and the contributions of σ* antibonding orbital occupancy, inner-sphere complexation, and interfacial electron migration were elucidated. The homolytic–heterolytic cleavage continuum is identified as the central coordinate. Its position is governed by σ* orbital occupancy, interfacial polarization, and reaction-zone confinement, which together bias the radical-to-nonradical partitioning alongside contributions from the adsorption geometry, persulfate speciation, local electric fields, solvent environment, and secondary radical conversion. Recognizing the inherent limitations of conventional radical-quenching diagnostics, this review proposes a unified electronic structure framework ",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-2",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-2-Landscape-Immunity--A-Missing-Spatial-Di",
+    "title": "Landscape Immunity:\nA Missing Spatial Dimension in\nChemical Risk Assessment",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Yingying Liu",
+      "Xiaowei Jin",
+      "Andrew C. Johnson",
+      "Jian Xu"
+    ],
+    "doi": "10.1021/acs.est.6c11477",
+    "link": "https://doi.org/10.1021/acs.est.6c11477",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-2",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-2-The-Benefits-of-a-kWh--Where-Do-Batterie",
+    "title": "The\nBenefits of\na kWh: Where Do Batteries Most Efficiently\nDecarbonize Light-Duty Vehicles?",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Nadine Alzaghrini",
+      "Dijuan Liang",
+      "Jean Schmitt",
+      "Amir F. N. Abdul-Manan",
+      "Jon McKechnie",
+      "I. Daniel Posen",
+      "Heather L. MacLean"
+    ],
+    "doi": "10.1021/acs.est.5c08123",
+    "link": "https://doi.org/10.1021/acs.est.5c08123",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Strategic allocation of battery capacity can help mitigate the impacts of mineral supply chains and battery production associated with light-duty vehicle (LDV) electrification. Using a vehicle life cycle assessment model, Carculator, that we tailor to model the characteristics of the U.S. LDV sector at the county level, we investigate which vehicle segments, geographic regions in the United States, and times of battery deployment achieve the greatest GHG reductions per kilowatt-hour (kWh) of battery from 2023 to 2050. Results show that GHG emissions from electrified powertrains do not scale linearly with battery capacity, and one kilowatt-hour of battery reduces the most GHG emissions when used in smaller batteries or when replacing inefficient use of internal combustion engine vehicles (i.e., urban driving, premium vehicles, and nonmild weather). An optimization model applied to the U.S. LDV sector demonstrates that under battery supply limits, GHG emissions are minimized when the entire fleet is partially electrified rather than when a portion of the fleet is fully electrified. Effectively, half of the model year life cycle GHG emissions can be mitigate",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-2",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-2-Tire-Wear-Particles-Remobilize-Nutrients",
+    "title": "Tire Wear Particles\nRemobilize Nutrients and Perturb\nCoupled Iron–Carbon–Phosphorus Cycles in Wetland Sediments:\nModulation by Iron Minerals and Hydrological Regimes",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Manman Cao",
+      "Yi Tao",
+      "Fei Wang",
+      "Shuai Ma",
+      "Feng Wang",
+      "Junhong Li",
+      "Ruiyi Xie",
+      "Na Xiao",
+      "Ke Sun"
+    ],
+    "doi": "10.1021/acs.est.6c16771",
+    "link": "https://doi.org/10.1021/acs.est.6c16771",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Tire wear particles (TWPs) are pervasive pollutants in wetland sediments, yet their biogeochemical consequences on coupled iron–carbon-phosphorus (Fe–C–P) cycles remain poorly understood. Herein, using full-factorial microcosms with two hydrological regimes (continuous flooding, drying-rewetting) and four treatments (control, TWP, iron minerals, combined), we demonstrate that TWP addition enriched protein-like dissolved organic matter (DOM) and was associated with enhanced dissimilatory Fe(III) reduction. This coincided with a 3.4%–7.3% decrease in solid-phase P, reflecting the redistribution of Fe-bound P into porewater. TWP addition altered microbial carbon metabolism, suppressing carbon use efficiency (CUE) under flooding at day 10 but facilitating recovery under drying-rewetting conditions. TWPs increased CH4 emissions by 3- to 21-fold and enhanced Fe-bound organic carbon (Fe-OC) formation by 45.1–67.4%. Fe minerals buffered P mobilization and suppressed methanogenesis. Metagenomic and 16S rRNA profiling revealed that TWPs enriched Anaerolineaceae and increased the abundance of methane-metabolism genes, whereas Fe minerals selected for stress-tolerant",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-2",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-1-Topological-and-Hydrodynamic-Controls-on",
+    "title": "Topological\nand Hydrodynamic Controls on Microplastic\nRetention in Porous Media: Evidence from 3D X-CT Observations",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Saihua Huang",
+      "Henglei Xu",
+      "Ping Tang",
+      "Yongchao Zhou",
+      "Chunyan Guo"
+    ],
+    "doi": "10.1021/acs.est.6c04475",
+    "link": "https://doi.org/10.1021/acs.est.6c04475",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Understanding the transport and retention behavior of microplastics (MPs) within subsurface environments remains limited by the complex internal topologies of porous media. This study investigated the spatial distribution and pore-scale retention patterns of MPs using column experiments combined with X-ray computed tomography (X-CT) under varying flow rates. Higher flow rates promote MP penetration and a more uniform distribution along the flow path. At the pore-scale, MP retention shifted from a combination of pore chambers and throats to mainly pore throats as flow rate increased. An innovative hydraulically weighted edge betweenness centrality (EBC), derived from Poiseuille’s law, was introduced to characterize the importance of pore throats under seepage hydrodynamics. The EBC analysis indicated that the retention of MPs tends to bypass preferential flow paths, with higher flow rates restricting clogging to marginal network regions. Furthermore, the importance ranking of topological parameters revealed that increasing flow rate altered their roles and drove a transition in the dominant retention mechanism from deposition to sieving. These insights exp",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-1",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-1-Against-All-Odds",
+    "title": "Against All Odds",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Julie B. Zimmerman",
+      "Bryan W Brooks"
+    ],
+    "doi": "10.1021/acs.est.6c15749",
+    "link": "https://doi.org/10.1021/acs.est.6c15749",
+    "volume": "60",
+    "issue": "47",
+    "pages": "33889-33893",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-1",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-1-Health-Risk-Assessment-Framework-Based-o",
+    "title": "Health\nRisk Assessment Framework Based on Key Characteristics\nand a Validated Physiologically Based Pharmacokinetic Model: A Case\nStudy of Cobalt-Induced Cardiotoxicity",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Xingyu Zhan",
+      "Yican Wang",
+      "Guoqing Xiong",
+      "Wen Gu",
+      "Yingyang He",
+      "Jing Yang",
+      "Lin Chen",
+      "Chenglei Qi",
+      "Xiling Liu",
+      "Xu Zhang",
+      "Song Tang",
+      "Yufei Dai"
+    ],
+    "doi": "10.1021/acs.est.6c09618",
+    "link": "https://doi.org/10.1021/acs.est.6c09618",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Health risk assessment of environmental pollutants remains a critical issue for global public health. However, risk assessment approaches based on single key events (KEs) still have their limitations. This study established the first risk assessment framework integrating key characteristics (KCs) and a validated physiologically based pharmacokinetic (PBPK) model, providing a novel strategy for a targeted risk assessment. Using an in vitro cobalt exposure model, we characterized cobalt-induced cardiotoxic phenotypes, identified KEs via transcriptomic profiling, and constructed the corresponding KC profiles. Benchmark dose (BMD) analysis derived transcriptomic points of departure (tPoDs) for the KEs and KCs. A recently developed PBPK model for cobalt was applied to extrapolate the human equivalent doses (HEDs) and average daily intakes (ADIs) for the general population. The most sensitive KC identified 2.4% of males and 3.9% of females as high-risk individuals, representing 33.9% and 48.8% reductions relative to the most sensitive KE-based estimates, respectively. This approach partially mitigates the uncertainties arising from relying on single KEs in risk",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-1",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-1-Issue-Publication-Information",
+    "title": "Issue Publication Information",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [],
+    "doi": "10.1021/esv060i047_2162387",
+    "link": "https://doi.org/10.1021/esv060i047_2162387",
+    "volume": "60",
+    "issue": "47",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-1",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-1-Solarization-Promotes-Co-Release-of-Fine",
+    "title": "Solarization\nPromotes Co-Release of Fine Microplastics\nand Organophosphorus Flame Retardants and Plasticizers from Mulch\nFilms in Greenhouse Soils",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Jing Wang",
+      "Yilin Wu",
+      "Xiangyi Huang",
+      "Xiaoxiao Li",
+      "Ziyuan Wang",
+      "Meng Gao",
+      "Lu Liu",
+      "Ana He",
+      "Peng Zhang",
+      "Lei Wang",
+      "Yiming Yao",
+      "Hongwen Sun"
+    ],
+    "doi": "10.1021/acs.est.6c13359",
+    "link": "https://doi.org/10.1021/acs.est.6c13359",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  Solarization is a routine agricultural practice for soil disinfestation widely applied in protected agriculture, but little is known about its impact on the behaviors of organophosphorus flame retardants and plasticizers (OPFRs) and organophosphite antioxidants (OPAs) in the solarized soils after the process of high-temperature and high-moisture conditions. This study investigated the occurrence of OPFRs in soils from 49 greenhouses used for vegetable cultivation in eastern China. Thirty-three of 42 target OPFRs and OPAs were detected, with tris(2,4-ditert-butylphenyl) phosphate (AO168═O) and aryl-OPFRs dominating, followed by alkyl- and chlorinated OPFRs. After real-scenario solarization, 24 greenhouses were revisited and the median of ∑OPFRs increased from 806 ng/g to 1246 ng/g. Particularly in mulched soils, the levels of AO168═O and multiple aryl novel organophosphorus compounds (NOPs) increased significantly, including bis(2,4-di-tert-butylphenyl) pentaerythritol diphosphate and its transformation products. This increase in OPFRs and NOPs was significantly associated with the enhanced release and enrichment of 20–100 μm microplastics, dominated by po",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-1",
+    "is_new": true
+  },
+  {
+    "id": "ES&T-2026-12-1-Warming-and-Wastewater-Management-Will-R",
+    "title": "Warming\nand Wastewater\nManagement Will Reshape Speciation\nof River Nitrogen Loading",
+    "journal": "ES&T",
+    "publisher": "ACS",
+    "authors": [
+      "Bridger J. Ruyle",
+      "Julian Merder",
+      "Gang Zhao",
+      "Anna M. Michalak"
+    ],
+    "doi": "10.1021/acs.est.6c09471",
+    "link": "https://doi.org/10.1021/acs.est.6c09471",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Abstract\n                  The impacts of nitrogen pollution depend on substrate bioavailability, with inorganic nitrogen species thought to be the primary driver of poor water quality. Effective management of aquatic nitrogen pollution therefore requires an understanding of mass loadings and speciation between inorganic and organic substrates. Here, we assess how nitrogen inputs, including from municipal wastewater discharges, land use, and climate, differentially impact river yields of inorganic and organic nitrogen across the continental United States (U.S.). We find that inorganic nitrogen yields are more sensitive to climate warming than organic nitrogen yields (−8% versus −3% per 1 °C increase) above air temperatures of approximately 15 °C. In addition, complete mitigation of wastewater nitrogen discharges could suppress inorganic nitrogen yield by up to 20–30% in the eastern United States, where nitrogen pollution is severe. Taken together, these effects would decrease the ratio of inorganic to total nitrogen from 0.48 ± 0.17 (average for 1988–2017) to 0.39 ± 0.14 (projected average for 2070–2099) in watersheds across the continental U.S. and nearly eliminate watersheds domi",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-1",
+    "is_new": true
+  },
+  {
+    "id": "NATU-2026-12-04-Rapid-soil-moisture-swings-emerge-as-a-c",
+    "title": "Rapid soil moisture swings emerge as a constraint on terrestrial ecosystem productivity",
+    "journal": "Nature Climate Change",
+    "publisher": "Nature",
+    "authors": [
+      "Yuheng Yang",
+      "Ruiying Zhao"
+    ],
+    "doi": "10.1038/s41558-026-02819-2",
+    "link": "https://www.nature.com/articles/s41558-026-02819-2",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Nature Climate Change, Published online: 04 December 2026; doi:10.1038/s41558-026-02819-2Rapid changes in soil moisture can threaten ecosystem productivity. Here the authors show that fast swings between drought and pluvial conditions increase with warming, leading to higher gross primary productivity losses than individual rapid changes.",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-04",
+    "is_new": true
+  },
+  {
+    "id": "NATU-2026-12-04-Modelling-ethnoclimatologies-of-climate-",
+    "title": "Modelling ethnoclimatologies of climate risk",
+    "journal": "Nature Climate Change",
+    "publisher": "Nature",
+    "authors": [
+      "J. D. Ford",
+      "S. Clerici",
+      "M. Banuet-Martinez",
+      "K. Minor",
+      "I. Malik",
+      "R. Biesbroek",
+      "S. Cooley",
+      "S. Harper",
+      "J. A. Lowe",
+      "N. Malleson",
+      "J. Ryan",
+      "S. Sandiford",
+      "A. Stringer",
+      "R. I. Woolway",
+      "W. W. L. Cheung"
+    ],
+    "doi": "10.1038/s41558-026-02807-6",
+    "link": "https://www.nature.com/articles/s41558-026-02807-6",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Nature Climate Change, Published online: 04 December 2026; doi:10.1038/s41558-026-02807-6Representing how local and cultural factors impact risks from physical climate hazards is a key challenge in climate risk assessments. This Perspective presents a modelling architecture for integrating this contextual knowledge to create ethnoclimatologies of climate risk.",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-04",
+    "is_new": true
+  },
+  {
+    "id": "ENVI-2026-12-04-Rising-Waters--Falling-Well-Being--The-E",
+    "title": "Rising Waters, Falling Well-Being: The Effects of the 2013 East German Flood on Subjective Well-Being",
+    "journal": "Environmental & Resource Economics",
+    "publisher": "Springer",
+    "authors": [
+      "Sachintha Fernando",
+      "Katharina Kolb",
+      "Christoph Wunder"
+    ],
+    "doi": "10.1007/s10640-026-01130-0",
+    "link": "https://link.springer.com/article/10.1007/s10640-026-01130-0",
+    "volume": "89",
+    "issue": "12",
+    "pages": "",
+    "abstract": "This paper employs a panel event study design to examine the causal effects of the 2013 flood disaster in East Germany on subjective well-being. We merge geospatial flood data with longitudinal data from the German Socio-Economic Panel (SOEP) to identify individuals in affected municipalities. Our results show that those affected by the flood report a significant life satisfaction drop of 0.17 points on an 11-point scale, which is equivalent to a 2.5% fall from pre-flood levels, in the year after the flood. While this average effect dissipates for the full sample, it is more severe and persistent for vulnerable subgroups. Specifically, individuals in peripheral areas and those with low incomes report sharper declines, with the negative effect persisting for the low-income group through 2016. Additionally, we observe a notable initial decrease in health satisfaction, followed by recovery, while financial satisfaction was largely unaffected.",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-04",
+    "is_new": true
+  },
+  {
+    "id": "NATU-2026-12-02-City-level-CO-sub-2--sub--emission-inven",
+    "title": "City-level CO<sub>2</sub> emission inventories in China over 1997–2023",
+    "journal": "Nature Sustainability",
+    "publisher": "Nature",
+    "authors": [
+      "Jinghang Xu",
+      "Sijia Cai",
+      "Yuli Shan",
+      "Yuru Guan",
+      "Ruoqi Li",
+      "Haibo Zhang",
+      "Miaomiao Liu",
+      "Jun Bi",
+      "Jonathan Oldfield",
+      "Yuan Li",
+      "Ya Zhou",
+      "Dabo Guan"
+    ],
+    "doi": "10.1038/s41893-026-02000-9",
+    "link": "https://www.nature.com/articles/s41893-026-02000-9",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Nature Sustainability, Published online: 02 December 2026; doi:10.1038/s41893-026-02000-9City-level CO2 emissions in China remain poorly documented, especially where energy data are limited. A study now delivers detailed inventories for 325 cities from 1997 to 2023 using a hybrid IPCC activity-based and machine learning approach.",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-02",
+    "is_new": true
+  },
+  {
+    "id": "NATU-2026-12-02-Global-vulnerability-of-Indigenous-child",
+    "title": "Global vulnerability of Indigenous children",
+    "journal": "Nature Climate Change",
+    "publisher": "Nature",
+    "authors": [
+      "Tegan Armarego-Marriott"
+    ],
+    "doi": "10.1038/s41558-026-02838-z",
+    "link": "https://www.nature.com/articles/s41558-026-02838-z",
+    "volume": "16",
+    "issue": "12",
+    "pages": "1352-1352",
+    "abstract": "Nature Climate Change, Published online: 02 December 2026; doi:10.1038/s41558-026-02838-zGlobal vulnerability of Indigenous children",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-02",
+    "is_new": true
+  },
+  {
+    "id": "NATU-2026-12-02-Warmer-oceans-and-wetter-monsoon",
+    "title": "Warmer oceans and wetter monsoon",
+    "journal": "Nature Climate Change",
+    "publisher": "Nature",
+    "authors": [
+      "Jasper Franke"
+    ],
+    "doi": "10.1038/s41558-026-02840-5",
+    "link": "https://www.nature.com/articles/s41558-026-02840-5",
+    "volume": "16",
+    "issue": "12",
+    "pages": "1352-1352",
+    "abstract": "Nature Climate Change, Published online: 02 December 2026; doi:10.1038/s41558-026-02840-5Warmer oceans and wetter monsoon",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-02",
+    "is_new": true
+  },
+  {
+    "id": "NATU-2026-12-02-Carbon-technology-s-scalable-deployment",
+    "title": "Carbon technology’s scalable deployment",
+    "journal": "Nature Climate Change",
+    "publisher": "Nature",
+    "authors": [
+      "Wenhui Cui"
+    ],
+    "doi": "10.1038/s41558-026-02839-y",
+    "link": "https://www.nature.com/articles/s41558-026-02839-y",
+    "volume": "16",
+    "issue": "12",
+    "pages": "1352-1352",
+    "abstract": "Nature Climate Change, Published online: 02 December 2026; doi:10.1038/s41558-026-02839-yCarbon technology’s scalable deployment",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-02",
+    "is_new": true
+  },
+  {
+    "id": "NATU-2026-12-02-Plant-and-microbial-contributions-to-soi",
+    "title": "Plant and microbial contributions to soil carbon",
+    "journal": "Nature Climate Change",
+    "publisher": "Nature",
+    "authors": [
+      "Shuai Yang"
+    ],
+    "doi": "10.1038/s41558-026-02837-0",
+    "link": "https://www.nature.com/articles/s41558-026-02837-0",
+    "volume": "16",
+    "issue": "12",
+    "pages": "1352-1352",
+    "abstract": "Nature Climate Change, Published online: 02 December 2026; doi:10.1038/s41558-026-02837-0Plant and microbial contributions to soil carbon",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-02",
+    "is_new": true
+  },
+  {
+    "id": "ENVI-2026-12-02-Does-Green-Re-Industrialization-Pay-off-",
+    "title": "Does Green Re-Industrialization Pay off? Impacts on Employment, Wages and Productivity",
+    "journal": "Environmental & Resource Economics",
+    "publisher": "Springer",
+    "authors": [
+      "Federico Fabio Frattini",
+      "Francesco Vona",
+      "Filippo Bontadini"
+    ],
+    "doi": "10.1007/s10640-026-01138-6",
+    "link": "https://link.springer.com/article/10.1007/s10640-026-01138-6",
+    "volume": "89",
+    "issue": "12",
+    "pages": "",
+    "abstract": "What are the consequences of green re-industrialization—that is, the expansion of manufacturing activities producing green goods—on labour market outcomes and industry dynamics? This paper quantifies these effects using new data on green manufacturing production for EU countries and 4-digit manufacturing industries over 2003–2017. We measure green production by aggregating granular PRODCOM product codes into industry-level indicators and link them to labour market and performance outcomes from Structural Business Statistics. To identify the causal effect of expanding green production on employment, wages, value added and labour productivity, we use a shift–share instrumental-variable strategy that exploits plausibly exogenous changes in green innovation outside Europe. We find that a 10 million increase in sold green production implies increases of 0.24% in employment and 0.25% in value added. We do not find effects on wages or labour productivity and estimates are similar in long-difference specifications. Accounting for input–output linkages within manufacturing roughly doubles the employment response, halving the implied cost per job, with gains concentrated along green value ch",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-02",
+    "is_new": true
+  },
+  {
+    "id": "NATU-2026-12-01-Warming-erodes-predictability-belowgroun",
+    "title": "Warming erodes predictability belowground",
+    "journal": "Nature Climate Change",
+    "publisher": "Nature",
+    "authors": [
+      "Jeffrey Blanchard"
+    ],
+    "doi": "10.1038/s41558-026-02817-4",
+    "link": "https://www.nature.com/articles/s41558-026-02817-4",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Nature Climate Change, Published online: 01 December 2026; doi:10.1038/s41558-026-02817-4Climate warming may make ecosystem functions harder to predict. Research shows that identical warming treatments can send soil communities along increasingly different trajectories, undermining ecosystem functioning.",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-01",
+    "is_new": true
+  },
+  {
+    "id": "NATU-2026-12-01-Warming-amplified-soil-community-dispers",
+    "title": "Warming-amplified soil community dispersion impairs grassland ecosystem functioning",
+    "journal": "Nature Climate Change",
+    "publisher": "Nature",
+    "authors": [
+      "Mengying Zhao",
+      "Xue Guo",
+      "Daliang Ning",
+      "Sihang Deng",
+      "Suo Liu",
+      "Zhifeng Yang",
+      "Siyang Jian",
+      "Xuanyu Tao",
+      "Linwei Wu",
+      "Mengting Yuan",
+      "Shun Han",
+      "Qiuting Zhang",
+      "Carolyn R. Cornell",
+      "Cong Wang",
+      "Mu Peng",
+      "Qi Qi",
+      "Gangsheng Wang",
+      "Qun Gao",
+      "Tianjiao Dai",
+      "Zheng Shi",
+      "Liyou Wu",
+      "Yunfeng Yang",
+      "Xueduan Liu",
+      "Jizhong Zhou"
+    ],
+    "doi": "10.1038/s41558-026-02813-8",
+    "link": "https://www.nature.com/articles/s41558-026-02813-8",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Nature Climate Change, Published online: 01 December 2026; doi:10.1038/s41558-026-02813-8The authors use 12 years of experimental data to show impacts of altered temperature, precipitation and biomass on grassland soil communities. Warming increased community dispersion of bacteria, fungi, protists and nematodes, with dispersion negatively correlating with ecosystem multifunctionality.",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-01",
+    "is_new": true
+  },
+  {
     "id": "ES&T-2026-11-8-Dual-Regulation-of-Monomer-Transport-Ena",
     "title": "Dual\nRegulation of Monomer Transport Enables Ultrahigh\nMg2+/Li+ Selectivity in Polyamide Nanofiltration\nMembranes",
     "journal": "ES&T",
@@ -20895,6 +21977,37 @@
     "is_new": false
   },
   {
+    "id": "NATU-2026-11-30-The-opportunity-readiness-paradox-constr",
+    "title": "The opportunity–readiness paradox constrains timber-based climate solutions",
+    "journal": "Nature Cities",
+    "publisher": "Nature",
+    "authors": [
+      "Chaohui Li",
+      "Tobias Seydewitz",
+      "Adrian Foong",
+      "Shan Jiang",
+      "Stepan Svintsov",
+      "Ramsha Tauqeer",
+      "Aleksandr Karpov",
+      "Maximilian Kotz",
+      "Philipp Misselwitz",
+      "Barbara K. Reck",
+      "Juergen K. Kropp",
+      "Anne Holsten",
+      "Hans Joachim Schellnhuber"
+    ],
+    "doi": "10.1038/s44284-026-00542-9",
+    "link": "https://www.nature.com/articles/s44284-026-00542-9",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Nature Cities, Published online: 30 November 2026; doi:10.1038/s44284-026-00542-9Across approximately 2,500 regional capitals, this study finds that timber-based mitigation potential is highest where policy, infrastructure and institutional readiness are weakest, revealing a global implementation gap.",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-11-30",
+    "is_new": true
+  },
+  {
     "id": "ENER-2026-11-3-EU-s-Carbon-Border-Adjustment-Mechanism-",
     "title": "EU’s Carbon Border Adjustment Mechanism (CBAM) or a Combination of Pre-CBAM Climate Policies?",
     "journal": "Energy Journal",
@@ -20940,7 +22053,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-29",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-28-Scalable-Catalytic-Ceramic-Membranes-wit",
@@ -20964,7 +22077,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-28",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-28-Reconstructing-Two-Decades-of-Traffic-Em",
@@ -20985,7 +22098,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-28",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-28-Electron-Transfer-Associated-Organic-Fou",
@@ -21013,7 +22126,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-28",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-28-Methylmercury-Export-from-Arctic-Great-R",
@@ -21048,7 +22161,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-28",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-28-Carbon-Storage-Gain-from-Four-Decades-of",
@@ -21071,7 +22184,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-28",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-28-Identifying-Driving-Factors-of-Speciated",
@@ -21101,7 +22214,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-28",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-28-Formation-and-Detectability-of-Pyroplast",
@@ -21127,7 +22240,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-28",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "NATU-2026-11-27-Frequent-co-occurring-atmospheric-phenom",
@@ -21144,7 +22257,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-27",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "NATU-2026-11-27-Climate-change-signals-for-adaptation-ac",
@@ -21166,7 +22279,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-27",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "NATU-2026-11-27-Tyre-wear-particles-as-important-contrib",
@@ -21194,7 +22307,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-27",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-2026-11-27-Macroeconomic-Transmission-and-Condition",
@@ -21215,7 +22328,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-27",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-27-Field-Scale-Dynamics-of-Pathogen-Indicat",
@@ -21236,7 +22349,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-27",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-27-Enabling-Machine-Based-Relationship-Disc",
@@ -21273,7 +22386,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-27",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-27-Leveraging-City-Level-Transmission-Hubs-",
@@ -21297,7 +22410,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-27",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-27-Integrated-Eco-Efficiency-of-Residential",
@@ -21322,7 +22435,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-27",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-27-Transmembrane-Bicarbonate-Regulated-Sele",
@@ -21346,7 +22459,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-27",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENVI-2026-11-26-Site-Aggregation-in-Recreational-Demand-",
@@ -21363,7 +22476,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-26",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-2026-11-26-Cross-Border-Participation--A-False-Hope",
@@ -21383,7 +22496,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-26",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-2026-11-26-Book-Review--Monetizing-Energy-Storage--",
@@ -21402,7 +22515,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-26",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-2026-11-26-Electricity-Liberalisation-in-Europe--Th",
@@ -21421,7 +22534,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-26",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-26-Decoupling-Physical-Effects-in-the-Inter",
@@ -21444,7 +22557,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-26",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-26-Apparent-Distribution-of-Per--and-Polyfl",
@@ -21466,7 +22579,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-26",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-26-MoodTOX--A-Multiscale-Interpretable-Grap",
@@ -21490,7 +22603,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-26",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-26-Biological-Soil-Crusts-Drive-Microbial-C",
@@ -21516,7 +22629,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-26",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-26-Enhanced-Droplet-Mode-Brown-Carbon-Forma",
@@ -21544,7 +22657,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-26",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-26-Shifts-in-Bacteria-DOM-Interactions-Acco",
@@ -21571,7 +22684,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-26",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-26-How-to-Be-More-Effective-in-Supporting-E",
@@ -21591,6 +22704,32 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-26",
+    "is_new": false
+  },
+  {
+    "id": "JAER-2026-11-25-The-Environmental-Impacts-of-Scaling-a-M",
+    "title": "The Environmental Impacts of Scaling a Microfinancial Product:Index-Based Livestock Insurance and East African Rangelands",
+    "journal": "JAERE",
+    "publisher": "University of Chicago Press",
+    "authors": [
+      "Steven W. Wilcox",
+      "Christopher B. Barrett",
+      "Nathan D. Jensen",
+      "Patrick E. Clark",
+      "Francesco Pietro Fava",
+      "Gerardo E. Soto",
+      "Njoki Kahiu",
+      "Ying Sun"
+    ],
+    "doi": "10.1086/744910",
+    "link": "https://doi.org/10.1086/744910",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-11-25",
     "is_new": true
   },
   {
@@ -21627,7 +22766,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-25",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "NATU-2026-11-25-Superspreading-droplets-for-scalable-and",
@@ -21673,7 +22812,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-25",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "NATU-2026-11-25-A-research-agenda-for-integrating-artifi",
@@ -21699,7 +22838,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-25",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "NATU-2026-11-25-Adapting-minds-to-live-with-climate-chan",
@@ -21719,7 +22858,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-25",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENVI-2026-11-25-How-Cost-Effective-Were-Subsidies-for-So",
@@ -21739,7 +22878,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-25",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-25-Artificial-Intelligence-for-Methane-Dete",
@@ -21773,7 +22912,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-25",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-25-Mechanistic-Interpretation-of-Machine-Le",
@@ -21794,7 +22933,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-25",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-25-Using-Street-View-and-Remote-Sensing-Ima",
@@ -21822,7 +22961,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-25",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-25-Mechanisms-and-Prediction-of------------",
@@ -21851,7 +22990,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-25",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-25-Laboratory-and-Field-Investigation-of-Am",
@@ -21878,7 +23017,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-25",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-25-Biomass-Derived-Supramolecular-Living-Hy",
@@ -21905,7 +23044,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-25",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-25-Revisiting-the-Climate-Benefits-Provided",
@@ -21929,7 +23068,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-25",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-25-Complementary-Mechanisms-for-Fe-II--Medi",
@@ -21954,7 +23093,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-25",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-25-When-Selectivity-Is-Not-Enough--Product-",
@@ -21974,7 +23113,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-25",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-25-Heatwaves-Shift-Ozone-Formation-toward-G",
@@ -21997,7 +23136,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-25",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "NATU-2026-11-23-Assessing-public-preferences-for-reformi",
@@ -22019,7 +23158,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-11-23",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-11-22-Human-Mitochondrial-HVRII-as-an-Indicato",
@@ -39122,6 +40261,550 @@
     "is_new": false
   },
   {
+    "id": "JEEM-0000-Modeling-seasonal-recreation-demand-with",
+    "title": "Modeling seasonal recreation demand with large choice sets: Importance sampling in the repeated nested logit framework",
+    "journal": "JEEM",
+    "publisher": "Elsevier",
+    "authors": [
+      "Oliver Becker",
+      "Tobias Börger",
+      "Petr Mariel",
+      "Jürgen Meyerhoff"
+    ],
+    "doi": "10.1016/j.jeem.2026.103445",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0095069626001658?dgcid=rss_sd_all",
+    "volume": "142",
+    "issue": "",
+    "pages": "103445",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "JEEM-0000-The-economics-and-psychology-of-carbon-t",
+    "title": "The economics and psychology of carbon tax acceptance: Evidence from a randomized survey experiment",
+    "journal": "JEEM",
+    "publisher": "Elsevier",
+    "authors": [
+      "Ximeng Fang",
+      "Stefania Innocenti"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0095069626001749?dgcid=rss_sd_all",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-How-does-digital-transformation-empower-",
+    "title": "How does digital transformation empower the green transition of listed healthcare companies? A persistent green innovation perspective",
+    "journal": "Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Yongjing Xie",
+      "Yanhua Li",
+      "Reziya Bawuerjiang",
+      "Zhen Zhang"
+    ],
+    "doi": "10.1016/j.eneco.2026.109745",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0140988326006250?dgcid=rss_sd_all",
+    "volume": "165",
+    "issue": "",
+    "pages": "109745",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Exploring-granular-risk-exposure--determ",
+    "title": "Exploring granular risk exposure, determinants, and financial performance effects for energy firms in China's new-type energy system transition: Insights from BERT and large language models",
+    "journal": "Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Ya-Fang Sun",
+      "Mingxue Li",
+      "Shiwei Yu",
+      "Yue-Jun Zhang",
+      "Haoran Duan"
+    ],
+    "doi": "10.1016/j.eneco.2026.109744",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0140988326006249?dgcid=rss_sd_all",
+    "volume": "165",
+    "issue": "",
+    "pages": "109744",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Higher-education-expansion-and-regional-",
+    "title": "Higher education expansion and regional carbon intensity in China: Evidence on local educational capacity",
+    "journal": "Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Qingfeng Cai",
+      "Qianyou Gu",
+      "Zhilin Deng",
+      "Wuyuan Chen"
+    ],
+    "doi": "10.1016/j.eneco.2026.109742",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0140988326006225?dgcid=rss_sd_all",
+    "volume": "165",
+    "issue": "",
+    "pages": "109742",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Climate-sensitive-energy-poverty-during-",
+    "title": "Climate-sensitive energy poverty during the European energy crisis: Heating-price shocks, pre-crisis trajectories and regional heating demand",
+    "journal": "Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Sławomir Śmiech",
+      "Kornelia Kłopecka-Miętka"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0140988326006377?dgcid=rss_sd_all",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Eminent-domain-reform-and-renewable-ener",
+    "title": "Eminent domain reform and renewable energy policy and deployment: evidence from U.S. states",
+    "journal": "Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Abdul Khaliq",
+      "Jamal Mamkhezri"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0140988326006286?dgcid=rss_sd_all",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Market-based-storage-dispatch-and-capaci",
+    "title": "Market-based storage dispatch and capacity accreditation in electricity markets",
+    "journal": "Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Siva Visvesvaran",
+      "Kaleb Smith",
+      "Jacob Mays"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0140988326006195?dgcid=rss_sd_all",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Who-predicts-whom--A-lead-lag-analysis-o",
+    "title": "Who predicts whom? A lead-lag analysis of industry stocks and commodities",
+    "journal": "Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Linxing Tian",
+      "Yaojie Zhang",
+      "Yi Wang",
+      "Daxiang Jin"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0140988326006274?dgcid=rss_sd_all",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Carbon-finance-and-the-coevolution-of-lo",
+    "title": "Carbon finance and the coevolution of low-carbon capability in supply chains: A synergistic evolution mechanism",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Jintao Lu",
+      "Zhencui Li",
+      "Yanling Guo",
+      "Xue-Li Chen",
+      "Rui Min",
+      "Malin Song"
+    ],
+    "doi": "10.1016/j.enpol.2026.115750",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006841?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115750",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Geopolitical-risk-and-renewable-energy-i",
+    "title": "Geopolitical risk and renewable energy in Europe: Institutions, shocks, and energy security",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Pasquale Marcello Falcone",
+      "Grazia Errichiello",
+      "Patrizio Giganti"
+    ],
+    "doi": "10.1016/j.enpol.2026.115760",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006944?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115760",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Can-energy-supply-diversification-offset",
+    "title": "Can energy supply diversification offset the spatial spillover effects of geopolitical tensions and energy policy uncertainty on energy prices in Europe ?",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Mohammed Alnour",
+      "Kumru Turköz",
+      "Abdullah Erkul"
+    ],
+    "doi": "10.1016/j.enpol.2026.115743",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006774?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115743",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Measuring--testing--and-understanding-th",
+    "title": "Measuring, testing, and understanding the developmental impact of mini-grids in the African context",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Jean-Claude Berthélemy"
+    ],
+    "doi": "10.1016/j.enpol.2026.115755",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006890?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115755",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Mind-the-gap--A-retrospective-assessment",
+    "title": "Mind the gap: A retrospective assessment of cost projections and demand assumptions for solar hybrid mini-grids in Sub-Saharan Africa",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Qinyou Yang",
+      "Niwei Zhu",
+      "Xinran Wang",
+      "Wulin Zhang"
+    ],
+    "doi": "10.1016/j.enpol.2026.115749",
+    "link": "https://www.sciencedirect.com/science/article/pii/S030142152600683X?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115749",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Energy-transition-pathways-for-expanding",
+    "title": "Energy transition pathways for expanding electricity access while reducing CO<sub>2</sub> emissions: Evidence from 53 economies classified as upper-middle income",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Junming He",
+      "Liying Tang",
+      "Mò Yuǎn"
+    ],
+    "doi": "10.1016/j.enpol.2026.115756",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006907?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115756",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Volunteering-on-whose-behalf--Residents-",
+    "title": "Volunteering on whose behalf? Residents’ perceptions of voluntarist high-level radioactive waste siting in a Japanese candidate host community",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Hidetoshi Yamashita",
+      "Hayato Koga",
+      "Kenichi Oshima"
+    ],
+    "doi": "10.1016/j.enpol.2026.115735",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006695?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115735",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Evaluating-energy-access-as-adaptive-inf",
+    "title": "Evaluating energy access as adaptive infrastructure: A double machine learning assessment of energy access, climate shocks, household welfare, and the asymmetric loss pattern in the Hindu Kush Himalaya",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Ashutosh Dev",
+      "Alan Brent",
+      "Timothy Anderson",
+      "Gokarna Bahadur Thapa"
+    ],
+    "doi": "10.1016/j.enpol.2026.115753",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006877?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115753",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Socio-economic-implications-of-South-Afr",
+    "title": "Socio-economic implications of South Africa's transition to renewable energy: A just transition perspective",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Sicelo Hezekiel Nkosi",
+      "Peter Ozaveshe Oviroh",
+      "Tien-Chien Jen"
+    ],
+    "doi": "10.1016/j.enpol.2026.115751",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006853?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115751",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Biojet-fuel-costs-and-financial-performa",
+    "title": "Biojet fuel costs and financial performance: A review and quantitative synthesis",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Wenbei Zhang",
+      "Meghan Lim",
+      "Marty Luckert",
+      "Feng Qiu"
+    ],
+    "doi": "10.1016/j.enpol.2026.115754",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006889?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115754",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Full-residential-electrification-under-d",
+    "title": "Full residential electrification under dynamic tariffs: costs, emissions, and regulatory barriers in German single-family homes",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Alexander Dreher",
+      "Heike Wetzel"
+    ],
+    "doi": "10.1016/j.enpol.2026.115744",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006786?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115744",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Residential-photovoltaic-economics-under",
+    "title": "Residential photovoltaic economics under feed-in tariff compression: An empirical bill-based lifecycle cost–benefit analysis",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Robert Haigh"
+    ],
+    "doi": "10.1016/j.enpol.2026.115752",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006865?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115752",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Exploring-policy-demands-for-large-scale",
+    "title": "Exploring policy demands for large-scale deployment of new energy storage technologies: A grounded theory study",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Baiyun Yuan",
+      "Chenyu Hu",
+      "Zhifang Li",
+      "Peng Zhang"
+    ],
+    "doi": "10.1016/j.enpol.2026.115747",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006816?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115747",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Holding-the-system-together--A-policy-pe",
+    "title": "Holding the system together: A policy perspective on hydropower in the energy transition",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Egidijus Kasiulis",
+      "József Kádár",
+      "Milena Rajić",
+      "Giovanna Cavazzini",
+      "Tina Dašić",
+      "David Christian Finger",
+      "Vezir Rexhepi",
+      "Ramazan Sari",
+      "Amina Selmanović",
+      "Ayşen Sivrikaya",
+      "Giacomo Zanetti",
+      "Emanuele Quaranta"
+    ],
+    "doi": "10.1016/j.enpol.2026.115739",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006737?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115739",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-From--em-sostenible--em--to--em-sustenta",
+    "title": "From <em>sostenible</em> to <em>sustentable</em>: A conceptual reframing of energy transition policy in Latin America — Evidence from Colombia",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "María Cecilia Ruiz Cardona",
+      "Carlos Humberto González Escobar"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006725?dgcid=rss_sd_all",
+    "volume": "221",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-The-welfare-logics-of-energy-demand-flex",
+    "title": "The welfare logics of energy demand flexibility: Testing hypotheses concerning responsibility, behavior, and monetary incentives",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Daniel H.B. Gamez",
+      "Johan Nordensvärd",
+      "Benjamin K. Sovacool",
+      "Erin Heinz",
+      "Frauke Urban",
+      "Muhammad Asif",
+      "Weimin Zhang",
+      "Patrik Thollander",
+      "Thomas Kwan"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006683?dgcid=rss_sd_all",
+    "volume": "221",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
     "id": "JEEM-0000-Fading-away--Tropical-storms-and-the-dec",
     "title": "Fading away: Tropical storms and the decline of internal migrant self-employment in China",
     "journal": "JEEM",
@@ -39139,7 +40822,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "JEEM-0000-Where-does-the-marginal-methane-molecule",
@@ -39158,7 +40841,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "JEEM-0000-Strategic-spillovers-of-time-inconsisten",
@@ -39179,7 +40862,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "JEEM-0000-Corrigendum-to--Fires-and-local-labor-ma",
@@ -39199,7 +40882,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Unravelling-interconnected-pathways-of-n",
@@ -39220,7 +40903,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Displacement-or-extinction--The-biodiver",
@@ -39241,7 +40924,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-From-carbon-constraints-to-price-incenti",
@@ -39264,7 +40947,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Institutional-race-to-the-bottom-and-asy",
@@ -39285,7 +40968,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Cross-regional-computing-power-dispatchi",
@@ -39306,7 +40989,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Tourism-designation-and-green-innovation",
@@ -39328,7 +41011,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Like-green-and-dislike-brown--How-do-pub",
@@ -39349,7 +41032,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Income-and-gender-disparities-in-electri",
@@ -39373,7 +41056,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Quantile-regression-postprocessing-with-",
@@ -39393,7 +41076,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Carbon-prices--production-network-leakag",
@@ -39416,7 +41099,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-From-pilot-to-policy--the-value-and-chal",
@@ -39438,7 +41121,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Carbon-emission-quota-allocation-for-Chi",
@@ -39459,7 +41142,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Neither-for-nor-against-renewable-energy",
@@ -39478,7 +41161,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Building-the-collective-layer--Regulator",
@@ -39500,7 +41183,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000--em-Winter-is-coming--em---unfolding-fri",
@@ -39521,7 +41204,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-An-effect-of-the-few--Public-acceptance-",
@@ -39543,7 +41226,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Fuel-price-stabilization--sovereign-debt",
@@ -39563,7 +41246,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Auction-cadence--Petrobras-divestments-a",
@@ -39583,7 +41266,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Effects-of-fine-granular-electricity-pro",
@@ -39607,7 +41290,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Enumerating-predictors-of-electric-vehic",
@@ -39633,7 +41316,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "JEEM-0000-Where-Does-the-Marginal-Methane-Molecule",
