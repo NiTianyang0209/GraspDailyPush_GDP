@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19T20:39:02+08:00",
+  "updated_at": "2026-12-20T05:35:22+08:00",
   "sources": [
     {
       "name": "人民网·要闻播报",
       "url": "http://www.people.com.cn",
       "items": [
         {
-          "title": "中国是维护世界稳定繁荣的中坚力量",
-          "url": "http://world.people.com.cn/n1/2026/1219/c1002-40854149.html",
+          "title": "王毅出席世界人工智能合作组织理事会全体会议",
+          "url": "http://politics.people.com.cn/n1/2026/1219/c1001-40854346.html",
           "summary": "",
           "time": ""
         },
@@ -72,8 +72,8 @@
       "url": "https://www.xinhuanet.com",
       "items": [
         {
-          "title": "王毅同塔吉克斯坦外长穆赫里丁会谈",
-          "url": "https://www.news.cn/politics/leaders/20261219/6f255e320bf7421f9676901ad756cd75/c.html",
+          "title": "开局之年“三农”探新丨“智慧管家”守护大国粮仓",
+          "url": "https://www.news.cn/politics/20261219/a878d38f168747e894d4bea794313165/c.html",
           "summary": "",
           "time": ""
         },
@@ -90,12 +90,6 @@
           "time": ""
         },
         {
-          "title": "开局之年“三农”探新丨“智慧管家”守护大国粮仓",
-          "url": "https://www.news.cn/politics/20261219/a878d38f168747e894d4bea794313165/c.html",
-          "summary": "",
-          "time": ""
-        },
-        {
           "title": "面向全行业的物流大数据平台“物流有数”发布",
           "url": "https://www.news.cn/tech/20261219/8718615091bd457fb68cbb56463747fa/c.html",
           "summary": "",
@@ -108,14 +102,20 @@
           "time": ""
         },
         {
-          "title": "应对强降雪 安徽多地全力保障生产生活秩序",
-          "url": "https://www.news.cn/local/20261219/24f026f0c4b44d49b5d639ccfd3719b7/c.html",
+          "title": "黄河宁夏段进入2026至2027年度凌汛期",
+          "url": "https://www.news.cn/local/20261219/690fc3a0b7bf4576ba00b1b42244514d/c.html",
           "summary": "",
           "time": ""
         },
         {
-          "title": "黄河宁夏段进入2026至2027年度凌汛期",
-          "url": "https://www.news.cn/local/20261219/690fc3a0b7bf4576ba00b1b42244514d/c.html",
+          "title": "成年居民健康生活方式行动指南发布",
+          "url": "https://www.news.cn/politics/20261219/8d1be608ae944da1be204f53b05434ea/c.html",
+          "summary": "",
+          "time": ""
+        },
+        {
+          "title": "天津未来五年全民健身重点推动“五大转变”",
+          "url": "https://www.news.cn/local/20261219/834203b5f69a44278752fba86d64d3b0/c.html",
           "summary": "",
           "time": ""
         },
@@ -126,8 +126,8 @@
           "time": ""
         },
         {
-          "title": "这群大学生给“东方红一号”设计伴星",
-          "url": "https://www.news.cn/tech/20261219/9135f03ef660408ebea7338fc7e5f304/c.html",
+          "title": "四部门约谈哈尔滨市人民政府主要负责人",
+          "url": "https://www.news.cn/politics/20261219/2baa7dc6fee74f6095926b6f8bd679c7/c.html",
           "summary": "",
           "time": ""
         }
@@ -156,14 +156,14 @@
           "time": ""
         },
         {
-          "title": "今年11月份全社会用电量同比增长4.3%",
-          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261219_3335475.shtml",
+          "title": "坚持实体经济不动摇，传统产业不能丢 (视频)",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261219_3335517.shtml",
           "summary": "",
           "time": ""
         },
         {
-          "title": "国家邮政局：前11个月快递业务收入同比增长6.3%",
-          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261219_3335325.shtml",
+          "title": "今年11月份全社会用电量同比增长4.3%",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261219_3335475.shtml",
           "summary": "",
           "time": ""
         },
@@ -186,14 +186,14 @@
           "time": ""
         },
         {
-          "title": "我国首个科考船专用口岸启用",
-          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261219_3335362.shtml",
+          "title": "值得铭记更是新起点！我国汽车出口突破千万辆",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261219_3335235.shtml",
           "summary": "",
           "time": ""
         },
         {
-          "title": "值得铭记更是新起点！我国汽车出口突破千万辆",
-          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261219_3335235.shtml",
+          "title": "美法官裁决要求联邦政府向更多进口商退还关税",
+          "url": "http://intl.ce.cn/qqss/202612/t20261219_3335465.shtml",
           "summary": "",
           "time": ""
         }
