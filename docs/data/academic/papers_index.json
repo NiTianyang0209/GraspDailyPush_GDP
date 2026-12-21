@@ -20135,7 +20135,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-7",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-5-Repurposing-Bromate-as-a-Radical-Precurs",
@@ -20646,6 +20646,26 @@
     "is_new": false
   },
   {
+    "id": "ENER-2026-12-20-The-Impact-of-CBAM-on-the-International-",
+    "title": "The Impact of CBAM on the International Competitiveness of Manufacturing Across Countries: Evidence from the Global Input-Output Price Model",
+    "journal": "Energy Journal",
+    "publisher": "SAGE",
+    "authors": [
+      "Yue-Jun Zhang",
+      "Wei-Yi Zhang"
+    ],
+    "doi": "10.1177/01956574261512982",
+    "link": "https://doi.org/10.1177/01956574261512982",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "By raising carbon-related costs on imports, the European Union’s Carbon Border Adjustment Mechanism (CBAM) may raise carbon-related costs and reshape the international competitiveness of manufacturing across countries. This paper employs the global input-output price model and structural decomposition analysis approach to explore the impact mechanisms of the CBAM on the international competitiveness of manufacturing in forty-four countries. The results show that: (1) The CBAM does not necessarily strengthen EU manufacturing. Due to the influence of global value chains, it weakens several EU manufacturing sectors such as “Machinery and Equipment,” with stronger impacts when steel- and aluminum-intensive downstream products are included. (2) The changes in the international competitiveness of manufacturing induced by the CBAM are mainly driven by the domestic value-added rate effect and industrial linkage effect of other economies. (3) Compared with the Critical Raw Materials Act, the CBAM offers weaker protection for EU manufacturing and may even weaken it.\n                  \n                    JEL Classification\n                    : F18, Trade and Environment; Q58, Environmental ",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-20",
+    "is_new": true
+  },
+  {
     "id": "ES&T-2026-12-2-Chemical-Free-Electrochemical-Recovery-o",
     "title": "Chemical-Free\nElectrochemical Recovery of Nickel and\nNitrogen from Acidic Nickel-Plating Wastewater",
     "journal": "ES&T",
@@ -20816,6 +20836,223 @@
     "is_new": false
   },
   {
+    "id": "NATU-2026-12-18-Artificial-intelligence-scaling-competes",
+    "title": "Artificial intelligence scaling competes with the clean energy transition for critical minerals",
+    "journal": "Nature Climate Change",
+    "publisher": "Nature",
+    "authors": [
+      "Ramana Gudipudi",
+      "Luis Costa",
+      "Darius Nassiry",
+      "Jürgen P. Kropp",
+      "Hans J. Schellnhuber",
+      "Dabo Guan",
+      "Felix Creutzig"
+    ],
+    "doi": "10.1038/s41558-026-02812-9",
+    "link": "https://www.nature.com/articles/s41558-026-02812-9",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Nature Climate Change, Published online: 18 December 2026; doi:10.1038/s41558-026-02812-9Data centres’ race for critical minerals threatens the energy transition, risking new mineral and energy lock-ins. We call for demand-oriented management of artificial intelligence infrastructure that enables policymakers to align its growth with planetary boundaries, and corporations to implement industry-specific sustainability blueprints.",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-18",
+    "is_new": true
+  },
+  {
+    "id": "NATU-2026-12-18-William-Nordhaus--1941-2026-",
+    "title": "William Nordhaus (1941–2026)",
+    "journal": "Nature Climate Change",
+    "publisher": "Nature",
+    "authors": [
+      "Robert Mendelsohn"
+    ],
+    "doi": "10.1038/s41558-026-02841-4",
+    "link": "https://www.nature.com/articles/s41558-026-02841-4",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Nature Climate Change, Published online: 18 December 2026; doi:10.1038/s41558-026-02841-4William Nordhaus (1941–2026)",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-18",
+    "is_new": true
+  },
+  {
+    "id": "ENER-2026-12-18-From-Tank-to-Odometer--Winners-and-Loser",
+    "title": "From Tank to Odometer: Winners and Losers from a Gas-to-VMT Tax Shift",
+    "journal": "Energy Journal",
+    "publisher": "SAGE",
+    "authors": [
+      "Christopher R. Knittel",
+      "Gilbert E. Metcalf",
+      "Shereein Saraf"
+    ],
+    "doi": "10.1177/01956574261505756",
+    "link": "https://doi.org/10.1177/01956574261505756",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Increased fuel efficiency and penetration of hybrid and electric vehicles have contributed to a steady decline in federal gasoline tax revenue. This has led to interest in possibly replacing the gasoline tax with a vehicle-miles traveled (VMT) tax. Using machine learning techniques, we analyze a VMT-Gasoline Tax swap at the census tract level. We find that rural and Republican-leaning areas generally benefit from this tax swap, while urban and Democrat-leaning areas generally experience higher taxation. We also show that vehicles benefit from a revenue-neutral VMT-gasoline tax swap solely on the basis of the vehicle’s fuel economy relative to the national average. Finally, we provide an analysis of an annual fee on EVs and PHEVs that was initially considered by Congress in 2025.\n                  \n                    JEL Classification:\n                    H22, Taxation and Subsidies: Incidence; H23, Taxation and Subsidies: Externalities; Redistributive Effects; Environmental Taxes and Subsidies; Q48, Energy: Government Policy; R48, Transportation Economics: Government Pricing and Policy",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-18",
+    "is_new": true
+  },
+  {
+    "id": "NATU-2026-12-16-Pyrotechnic-threats",
+    "title": "Pyrotechnic threats",
+    "journal": "Nature Sustainability",
+    "publisher": "Nature",
+    "authors": [],
+    "doi": "10.1038/s41893-026-02012-5",
+    "link": "https://www.nature.com/articles/s41893-026-02012-5",
+    "volume": "9",
+    "issue": "12",
+    "pages": "1879-1879",
+    "abstract": "Nature Sustainability, Published online: 16 December 2026; doi:10.1038/s41893-026-02012-5The beauty of fireworks is fleeting, but their impacts on human health, animals and the environment can persist long after the celebrations. Developing more sustainable alternatives can help reconcile safety and environmental concerns with cultural traditions.",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-16",
+    "is_new": true
+  },
+  {
+    "id": "NATU-2026-12-16-Artificial-intelligence-drives-divergent",
+    "title": "Artificial intelligence drives divergent emission futures",
+    "journal": "Nature Climate Change",
+    "publisher": "Nature",
+    "authors": [
+      "Hamish Beath",
+      "Shivika Mittal",
+      "Ajay Gambhir",
+      "Samira Barzin",
+      "John Bistline",
+      "Vlad C. Coroamǎ",
+      "Felix Creutzig",
+      "Lynn H. Kaack",
+      "George Kamiya",
+      "Charlie Wilson",
+      "Joeri Rogelj",
+      "Robin D. Lamboll"
+    ],
+    "doi": "10.1038/s41558-026-02793-9",
+    "link": "https://www.nature.com/articles/s41558-026-02793-9",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Nature Climate Change, Published online: 16 December 2026; doi:10.1038/s41558-026-02793-9Artificial intelligence could reshape emissions in many ways yet estimates of this are absent in most climate futures. Using expert elicitation and an integrated assessment model, researchers estimate the range of such impacts by 2040, considering several technology change and policy eventualities.",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-16",
+    "is_new": true
+  },
+  {
+    "id": "NATU-2026-12-16-Climate-models-overestimate-the-spatial-",
+    "title": "Climate models overestimate the spatial footprint of extratropical marine heatwaves",
+    "journal": "Nature Climate Change",
+    "publisher": "Nature",
+    "authors": [
+      "Yifan Ma",
+      "Ruijian Gou",
+      "Lixin Wu",
+      "Gerrit Lohmann"
+    ],
+    "doi": "10.1038/s41558-026-02818-3",
+    "link": "https://www.nature.com/articles/s41558-026-02818-3",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "Nature Climate Change, Published online: 16 December 2026; doi:10.1038/s41558-026-02818-3Marine heatwaves (MHWs) are typically considered in terms of duration and intensity, yet their spatial structure influences the impacts of these events. This work shows improved representation of mesoscale dynamics in high-resolution simulations, providing better representation of extratropical MHWs.",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-16",
+    "is_new": true
+  },
+  {
+    "id": "ENER-2026-12-16-Competition--Contracts-and-Auctions-for-",
+    "title": "Competition, Contracts and Auctions for Renewable Electricity Support: Competition for the Market but Not Yet in the Market",
+    "journal": "Energy Journal",
+    "publisher": "SAGE",
+    "authors": [
+      "Richard Green",
+      "David Newbery"
+    ],
+    "doi": "10.1177/01956574261506125",
+    "link": "https://doi.org/10.1177/01956574261506125",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "This article surveys Britain’s groping attempts at delivering adequate volumes of RES at an acceptable system cost, and proposes reforms to support contracts and transmission charging. Littlechild as the first electricity regulator oversaw the first auctions for renewable electricity contracts. Renewable Obligation certificates added a premium to the market price and accelerated deployment at high cost, until replaced by Contracts for Difference for wind and solar PV, now auctioned. Firm access and locational transmission pricing can work if support is suspended in negative price periods and transmission charges for new entrants are based on marginal expansion costs. Given this approach, the proposed new subsea HVDC links from Scotland would require new windfarms to have capacity factors of 50 percent to compete with windfarms in England of 34 percent capacity factors, while onshore links would deliver at current modest transmission charges.\n                  \n                    JEL Classification:\n                    L94, Electric Utilities; Q42, Alternative Energy Sources; Q48, Energy: Government Policy",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-16",
+    "is_new": true
+  },
+  {
+    "id": "ENVI-2026-12-15-Extreme-Heat-and-Mental-Health-Care-in-a",
+    "title": "Extreme Heat and Mental Health Care in a Low-Avoidance Setting",
+    "journal": "Environmental & Resource Economics",
+    "publisher": "Springer",
+    "authors": [
+      "Giulia Martinelli",
+      "Alessandro Palma"
+    ],
+    "doi": "10.1007/s10640-026-01139-5",
+    "link": "https://link.springer.com/article/10.1007/s10640-026-01139-5",
+    "volume": "89",
+    "issue": "12",
+    "pages": "",
+    "abstract": "We estimate the effect of extreme heat on mental-health care use in England, where the prevalence of residential air conditioning is limited. We combine administrative records from NHS Talking Therapies, a large public programme for depression and anxiety, with pharmaceutical prescription data and weather information for 2015–2019. Exploiting monthly temperature variation across Clinical Commissioning Groups, we find that maximum temperatures above $$34^\\circ\\text{C}$$ increase referrals, clinical assessments, and first treatments by approximately 7%, 15%, and 12%, respectively. Effects are stronger under persistent exposure, rising after consecutive hot days. Prescriptions for anxiolytics and antidepressants increase in the same temperature range, corroborating the evidence from psychological therapy records. Our back-of-the-envelope calculations indicate that heat-related changes in mental-health care use entail substantial direct NHS costs.",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-15",
+    "is_new": true
+  },
+  {
+    "id": "NATU-2026-12-14-The-distance-to-the-park",
+    "title": "The distance to the park",
+    "journal": "Nature Cities",
+    "publisher": "Nature",
+    "authors": [
+      "Abdelbaseer A. Mohamed"
+    ],
+    "doi": "10.1038/s44284-026-00507-y",
+    "link": "https://www.nature.com/articles/s44284-026-00507-y",
+    "volume": "3",
+    "issue": "12",
+    "pages": "1211-1212",
+    "abstract": "Nature Cities, Published online: 14 December 2026; doi:10.1038/s44284-026-00507-yIn Nasr City, Cairo, the nearest park is broken and the best park is unreachable; the distance between them is measured not in kilometers, but in price. Urban researcher and father Abdelbaseer Mohamed reflects on what his son sees from the balcony — and what the city has made invisible.",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-14",
+    "is_new": true
+  },
+  {
+    "id": "REEP-2026-12-14-From-Data-to-Deterrence--Environmental-I",
+    "title": "From Data to Deterrence: Environmental Intelligence for Enforcement",
+    "journal": "REEP",
+    "publisher": "Oxford Academic",
+    "authors": [
+      "Pablo Aguirre-Hormann",
+      "Cristóbal de la Maza",
+      "Francisco Donoso",
+      "Verónica Campos",
+      "Marie Claude Plumer",
+      "Daniel Ho"
+    ],
+    "doi": "10.1086/744486",
+    "link": "https://doi.org/10.1086/744486",
+    "volume": "",
+    "issue": "",
+    "pages": "000-000",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "2026-12-14",
+    "is_new": true
+  },
+  {
     "id": "NATU-2026-12-14-Urban-relocation-in-the-past",
     "title": "Urban relocation in the past",
     "journal": "Nature Cities",
@@ -20842,7 +21079,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-14",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENVI-2026-12-14-Air-Pollution-and-Labor-Productivity--Ev",
@@ -20864,7 +21101,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-14",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-14-Polymer-Bridging-Drives-the-Enhanced-Rea",
@@ -20891,7 +21128,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-14",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-14-Dual-Sink-Microplastic-Capture-from-Comp",
@@ -20915,7 +21152,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-14",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-14-Screening-of-PFAS-Groundwater-Contaminat",
@@ -20936,7 +21173,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-14",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-13-3D-Bioprinted-Living-Hydrogel-Constructs",
@@ -20961,7 +21198,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-13",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-13-Hybrid-Artificial-Intelligence-Reduces-I",
@@ -20986,7 +21223,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-13",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-12-Accounting-for-Uncertainty-in-Biodegrada",
@@ -21009,7 +21246,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-12",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-12-Extracellular-Electron-Transfer-Coupled-",
@@ -21033,7 +21270,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-12",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-12-The-Detectability-of-Global-HFC-Breaches",
@@ -21055,7 +21292,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-12",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-12-Initial-Phase-State-and-Chemical-Charact",
@@ -21086,7 +21323,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-12",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "NATU-2026-12-11-Supporting-carbon-pricing-markets-with-p",
@@ -21106,7 +21343,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "NATU-2026-12-11-A-longitudinal-perspective-is-needed-in-",
@@ -21125,7 +21362,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "NATU-2026-12-11-The-value-of-impact-attribution-for-moni",
@@ -21146,7 +21383,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "NATU-2026-12-11-Probabilistic-assessment-should-compleme",
@@ -21168,7 +21405,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "NATU-2026-12-11-Limiting-global-warming-can-avoid-tippin",
@@ -21194,7 +21431,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-11-Spatiotemporal-Mapping-of-PFAS-Transplac",
@@ -21222,7 +21459,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-11-Variation-in-and-Drivers-of-Wintertime-S",
@@ -21256,7 +21493,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-11-Constraining-Atmospheric-Sources-and-Sea",
@@ -21281,7 +21518,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-11-Prioritizing-Early-Opportunities-to-Enha",
@@ -21304,7 +21541,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-11-Optimized-Food-Bioenergy-Symbiosis-for-S",
@@ -21331,7 +21568,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-11-Pollutant-Oxidation-Intermediate-Acceler",
@@ -21357,7 +21594,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-11-An-Important-but-Overlooked-Dietary-Expo",
@@ -21387,7 +21624,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-11-Hotspots-and-Mitigation-of-Water-Quality",
@@ -21409,7 +21646,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-11-Phototransformed-Sunscreen-Mixtures-Thre",
@@ -21429,7 +21666,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-11-Tunnel-Blasting-Generates-Unexpected-Org",
@@ -21457,7 +21694,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-11-Coupled-Pathways-and-Selectivity-of-Orga",
@@ -21485,7 +21722,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-11-Nanocomposite-Single-Layer-Hydrogels-for",
@@ -21510,7 +21747,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-11-Exploring-Traffic-Enhanced-New-Particle-",
@@ -21546,7 +21783,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-11",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "NATU-2026-12-10-Contributions-of-biodiversity-genomics-a",
@@ -21720,7 +21957,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-10",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "REEP-2026-12-10-Complementing-Natural-Capital-Accounting",
@@ -21741,7 +21978,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-10",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "REEP-2026-12-10-Integrating-Cumulative-Impacts-into-Poli",
@@ -21762,7 +21999,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-10",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "REEP-2026-12-10-Climate-Nationalism",
@@ -21781,7 +22018,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-10",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-10-Application-of-Microbial-Metal-Reduction",
@@ -21807,7 +22044,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-10",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-10-Unveiling-Distinct-Mechanism-of-Noble-Me",
@@ -21836,7 +22073,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-10",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-10-A-Large-Contribution-of-New-Particle-Gro",
@@ -21871,7 +22108,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-10",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-10-Varied-and-Evolving-Chemical-Composition",
@@ -21899,7 +22136,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-10",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-10-Photo-Oxidants-from-Excited-Biomass-Burn",
@@ -21930,7 +22167,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-10",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-10-Sustainable-Systems--A-Framework-for-Acc",
@@ -21951,7 +22188,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-10",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-10-Defect-Filled--Nitrogen-Free-SACs-with-M",
@@ -21980,7 +22217,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-10",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-10-Regionally-Representative-Observations-R",
@@ -22001,7 +22238,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-10",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ES&T-2026-12-1-Topological-and-Hydrodynamic-Controls-on",
@@ -22162,7 +22399,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-07",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "NATU-2026-12-07-Soil-life-in-climate-crediting",
@@ -22184,7 +22421,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-07",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "NATU-2026-12-07-Attention-emotion-signatures-of-urban-he",
@@ -22210,7 +22447,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-07",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENVI-2026-12-07-On-Damage-Sensitivity-and-Stability-in-I",
@@ -22230,7 +22467,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "2026-12-07",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "NATU-2026-12-04-Rapid-soil-moisture-swings-emerge-as-a-c",
@@ -41556,6 +41793,506 @@
     "is_new": false
   },
   {
+    "id": "JEEM-0000-Carbon-taxes-vs--carbon-sinks--Optimal-f",
+    "title": "Carbon taxes vs. carbon sinks: Optimal forest regulation in general equilibrium",
+    "journal": "JEEM",
+    "publisher": "Elsevier",
+    "authors": [
+      "Eljas Aalto"
+    ],
+    "doi": "10.1016/j.jeem.2026.103460",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0095069626001804?dgcid=rss_sd_all",
+    "volume": "142",
+    "issue": "",
+    "pages": "103460",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "JEEM-0000-Poor-and-unequal-US-counties-are-more-vu",
+    "title": "Poor and unequal US counties are more vulnerable to hurricane damage",
+    "journal": "JEEM",
+    "publisher": "Elsevier",
+    "authors": [
+      "Jan Hassel",
+      "Thomas Vogt",
+      "Katja Frieler",
+      "Christian Otto"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0095069626001816?dgcid=rss_sd_all",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "JEEM-0000-Additionality-and-Targeting-in-Payment-f",
+    "title": "Additionality and Targeting in Payment for Eco-system Services: Property-Level Evidence from Costa Rica",
+    "journal": "JEEM",
+    "publisher": "Elsevier",
+    "authors": [
+      "Pablo J. Ordóñez",
+      "Juan Manuel Murguia",
+      "Leonardo Corral",
+      "Gilmar Navarrete-Chacón"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0095069626001828?dgcid=rss_sd_all",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "JEEM-0000-Adapting-to-natural-disasters-through-be",
+    "title": "Adapting to natural disasters through better information: Evidence from the home seller disclosure requirement",
+    "journal": "JEEM",
+    "publisher": "Elsevier",
+    "authors": [
+      "Seunghoon Lee"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S009506962600183X?dgcid=rss_sd_all",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-The-different-effects-of-oil-and-gas-sup",
+    "title": "The different effects of oil and gas supply shocks on euro area inflation",
+    "journal": "Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Francesco Corsello",
+      "Andrea Foschi"
+    ],
+    "doi": "10.2139/ssrn.6964210",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0140988326006456?dgcid=rss_sd_all",
+    "volume": "166",
+    "issue": "",
+    "pages": "",
+    "abstract": "This paper examines the heterogeneous pass-through of oil and gas supply shocks to euro-area consumer inflation. Using externally identified oil and gas supply shocks, granular HICP data and local projections, we document three main results. First, oil and gas shocks differ sharply in timing and persistence: oil shocks transmit rapidly to consumer fuels but fade relatively quickly, whereas gas shocks pass through more gradually to household energy bills but generate stronger indirect effects. Second, the pass-through is highly heterogeneous across the consumption basket: food prices respond early and broadly, while non-energy industrial goods and especially services adjust more slowly and unevenly. Third, the inflation environment matters. Indirect effects are muted in low- or normal-inflation regimes but become larger and more persistent in high-inflation regimes, especially for gas shocks. These findings imply that the inflationary impact of energy shocks depends not only on their initial size, but also on the energy source involved, the sectoral structure of production and the inflationary environment.",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Corrigendum-to--From-pilot-to-policy--th",
+    "title": "Corrigendum to “From pilot to policy: the value and challenges of environmental policy experimentation in China” [Energy Econ., Volume 165, 109720]",
+    "journal": "Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Qin Xiao",
+      "Yixiao Jin",
+      "Chunping Zhong",
+      "Yuechuan Zhao"
+    ],
+    "doi": "10.1016/j.eneco.2026.109756",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0140988326006365?dgcid=rss_sd_all",
+    "volume": "166",
+    "issue": "",
+    "pages": "109756",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Do-firms-co-developing-green-standards-a",
+    "title": "Do firms co-developing green standards achieve faster technology diffusion?",
+    "journal": "Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Lianfen Wang",
+      "Wenqing Yang",
+      "Yongchang Chen"
+    ],
+    "doi": "10.1016/j.eneco.2026.109769",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0140988326006493?dgcid=rss_sd_all",
+    "volume": "166",
+    "issue": "",
+    "pages": "109769",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Energy-Poverty-and-Life-Satisfaction--Me",
+    "title": "Energy Poverty and Life Satisfaction: Measurement and Affective Pathways",
+    "journal": "Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Emmanuel Asane-Otoo",
+      "Abigail Opokua Asare"
+    ],
+    "doi": "10.1016/j.eneco.2026.109762",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0140988326006420?dgcid=rss_sd_all",
+    "volume": "166",
+    "issue": "",
+    "pages": "109762",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Corrigendum-to--Consumer-income-heteroge",
+    "title": "Corrigendum to “Consumer income heterogeneity and firm sustainability investments” [Energy Econ. 164 (2026) 109683]",
+    "journal": "Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Ekundayo Shittu",
+      "Carmen Weigelt"
+    ],
+    "doi": "10.1016/j.eneco.2026.109725",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0140988326006055?dgcid=rss_sd_all",
+    "volume": "165",
+    "issue": "",
+    "pages": "109725",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Counterfactual-attribution-of-inter-prov",
+    "title": "Counterfactual attribution of inter-provincial carbon inequality in China: a Shapley value decomposition",
+    "journal": "Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Fengtao Guang",
+      "Jiaming Xu",
+      "Xizi Lan"
+    ],
+    "doi": "10.1016/j.eneco.2026.109764",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0140988326006444?dgcid=rss_sd_all",
+    "volume": "165",
+    "issue": "",
+    "pages": "109764",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Smoothing-retail-electricity-prices-in-S",
+    "title": "Smoothing retail electricity prices in Spain’s PVPC: Hourly expenditure dispersion and system effects",
+    "journal": "Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Marco Baudino"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S014098832600650X?dgcid=rss_sd_all",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Green-technology-adoption-over-the-life-",
+    "title": "Green technology adoption over the life cycle: Heat pumps in the U.K.",
+    "journal": "Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Francesca Crucitti",
+      "Matthias Mersch",
+      "Alexander Michaelides",
+      "Anastasiya Ostrovnaya"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S014098832600647X?dgcid=rss_sd_all",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Learning-market-volatility-distributions",
+    "title": "Learning market volatility distributions: A distributional graph neural architecture for probabilistic price forecasting in the Australian National Electricity Market",
+    "journal": "Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Jayakrishna Puthi",
+      "Belinda Schwerin",
+      "Mohammad J. Sanjari",
+      "Sascha Stegen"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0140988326006468?dgcid=rss_sd_all",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Regulatory-attention--ownership--and-str",
+    "title": "Regulatory attention, ownership, and strategic compliance: Evidence from China's environmental centralization",
+    "journal": "Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Xiaoling Ouyang",
+      "Yao Xin",
+      "Zishuo Zhang"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0140988326006523?dgcid=rss_sd_all",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Energy-solidarity-and-third-party-access",
+    "title": "Energy solidarity and third-party access: EU gas and LNG security amid the geopolitics of the energy transition",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Sara Mohsenin",
+      "Reyhaneh Loni",
+      "Mohammad Hossein Ahmadi"
+    ],
+    "doi": "10.1016/j.enpol.2026.115769",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526007032?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115769",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-An-information-experiment-on-the-support",
+    "title": "An information experiment on the support for the European Green Deal: Intertemporal trade-offs and energy security",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Alessandro Castagnetti",
+      "Klaudijo Klaser"
+    ],
+    "doi": "10.1016/j.enpol.2026.115768",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526007020?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115768",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-The-effect-of-international-assistance-o",
+    "title": "The effect of international assistance on sustainable energy development: How does country governance matter?",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Yuling Pan",
+      "Feiyang Wang",
+      "Jiancheng Wang",
+      "Bolin Yu"
+    ],
+    "doi": "10.1016/j.enpol.2026.115772",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526007068?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115772",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-The-green-on-green-debate-around-renewab",
+    "title": "The green-on-green debate around renewable energy. Resource productivity, population density and environmental trade-offs in wind and solar plants",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Enrique San-Martín",
+      "Patxi Elizalde"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006956?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Gender-equity-and-the-policy-practice-ga",
+    "title": "Gender equity and the policy-practice gap in the energy transition: A mixed-methods study in Europe and beyond",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Stella Hadjistassou",
+      "Sara Bagherzadeh Jalilvand",
+      "Markos Asprou",
+      "Lenos Hadjidemetriou",
+      "Petar Krstevski",
+      "Mathaios Panteli"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526007184?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Energy-related-financial-literacy-and-fu",
+    "title": "Energy-related financial literacy and fuel efficiency: Evidence from motorcycles in Nepal",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Naveen Adhikari",
+      "Massimo Filippini",
+      "Nilkanth Kumar",
+      "Nirmal Kumar Raut",
+      "Suchita Srinivasan"
+    ],
+    "doi": "10.2139/ssrn.4668048",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006804?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Beyond-appliance-access--cooling-depriva",
+    "title": "Beyond appliance access: cooling deprivation after air-conditioning saturation in Korea",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Jong-Won Lee"
+    ],
+    "doi": "10.1016/j.enpol.2026.115775",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526007093?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "115775",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Financing-owner-occupied-retrofit-in-the",
+    "title": "Financing owner-occupied retrofit in the United Kingdom: Interdependent misalignments and policy implications",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Habib Ghasemi",
+      "Joanne Patterson"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526007111?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "ENER-0000-Including-social-behaviour-in-demand-mod",
+    "title": "Including social behaviour in demand modelling changes regional electricity demand estimates: insights from an Australian case study",
+    "journal": "Energy Policy",
+    "publisher": "Elsevier",
+    "authors": [
+      "Benjamin Hofmann",
+      "Rajith Vidanaarachchi",
+      "Marnie Shaw"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0301421526006828?dgcid=rss_sd_all",
+    "volume": "222",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
+    "id": "RESO-0000-Renewable-portfolio-standards--vertical-",
+    "title": "Renewable portfolio standards, vertical structure, and investment",
+    "journal": "Resource and Energy Economics",
+    "publisher": "Elsevier",
+    "authors": [
+      "Harim Kim",
+      "Mario Samano"
+    ],
+    "doi": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0928765526000680?dgcid=rss_sd_all",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "keywords": [],
+    "theme": "green",
+    "publication_date": "",
+    "is_new": true
+  },
+  {
     "id": "JEEM-0000-Understanding-carbon-leakage",
     "title": "Understanding carbon leakage",
     "journal": "JEEM",
@@ -41573,7 +42310,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "JEEM-0000-Does-flood-insurance-help-neighborhoods-",
@@ -41593,7 +42330,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "JEEM-0000-Carbon-taxes-vs--Carbon-sinks--Optimal-f",
@@ -41612,7 +42349,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "JEEM-0000-Higher-fuel-prices-and-walking-behavior-",
@@ -41631,7 +42368,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "JEEM-0000-Retaining-population-with-water--Irrigat",
@@ -41654,7 +42391,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "JEEM-0000-Gold-plate-or-glint--Market-structure-an",
@@ -41673,7 +42410,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Regional-flexibility-market-design-withi",
@@ -41695,7 +42432,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-US-China-tensions-and-oil-prices",
@@ -41714,7 +42451,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Artificial-intelligence-and-corporate-ca",
@@ -41735,7 +42472,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Robust-estimation-of-willingness-to-pay-",
@@ -41755,7 +42492,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-On-adaptation-and-systematic-uncertainty",
@@ -41774,7 +42511,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Mismatch-by-design--Imbalance-penalty-pa",
@@ -41795,7 +42532,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Carbon-risks-in-the-shadow-of-interurban",
@@ -41818,7 +42555,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Oil-supply-shocks-and-exchange-rate-dive",
@@ -41841,7 +42578,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Energy-market-resilience-to-uncertainty-",
@@ -41863,7 +42600,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Do-carbon-price-forecasts-improve-compli",
@@ -41885,7 +42622,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Decision-making-in-a-new-energy-vehicle-",
@@ -41908,7 +42645,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Effect-of-new-energy-city-pilot-on-energ",
@@ -41928,7 +42665,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Investment-in-power-generation-projects-",
@@ -41950,7 +42687,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-The-geopolitics-of-the-energy-transition",
@@ -41969,7 +42706,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Navigating-aviation-decarbonization-unde",
@@ -41992,7 +42729,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-US-sanctions-and-renewable-energy-transi",
@@ -42014,7 +42751,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Decarbonizing-hard-to-abate-industry-sec",
@@ -42042,7 +42779,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ENER-0000-Do-consumers-notice-and-perceive-the-ene",
@@ -42065,7 +42802,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "RESO-0000-Do-residential-solar-panels-pay--Private",
@@ -42085,7 +42822,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "RESO-0000-Unveiling-cognitive-factor-dynamics--How",
@@ -42104,7 +42841,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "RESO-0000-Hydrogen-infrastructure--fuel-cell-elect",
@@ -42123,7 +42860,7 @@
     "keywords": [],
     "theme": "green",
     "publication_date": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "JEEM-0000-Modeling-seasonal-recreation-demand-with",
